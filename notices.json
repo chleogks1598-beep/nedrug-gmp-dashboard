@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "key": "m_891/46082",
+   "board": "m_891",
+   "boardName": "대전청 공지사항",
+   "seq": "46082",
+   "title": "2026년 비공개기록물 공개 재분류 결과 알림",
+   "date": "2026-11-27",
+   "url": "https://www.mfds.go.kr/brd/m_891/view.do?seq=46082",
+   "kw": [],
+   "firstSeen": "2026-11-30T01:30:48.556Z"
+  },
+  {
    "key": "m_74/45259",
    "board": "m_74",
    "boardName": "식약처 공지사항",
