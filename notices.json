@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "key": "m_74/45261",
+   "board": "m_74",
+   "boardName": "식약처 공지사항",
+   "seq": "45261",
+   "title": "(알림) 식품안심업소 지정 현황(2026.11.30. 기준)",
+   "date": "2026-12-01",
+   "url": "https://www.mfds.go.kr/brd/m_74/view.do?seq=45261",
+   "kw": [],
+   "firstSeen": "2026-12-01T01:30:35.626Z"
+  },
+  {
    "key": "m_74/45260",
    "board": "m_74",
    "boardName": "식약처 공지사항",
