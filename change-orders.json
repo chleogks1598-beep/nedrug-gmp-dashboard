@@ -1,15 +1,15 @@
 [
   {
-    "key": "20260207/2",
-    "infoNo": "20260207",
+    "key": "20260197/2",
+    "infoNo": "20260197",
     "infoClassCode": "2",
-    "title": "갈근탕 함유 제제",
+    "title": "디멘히드리네이트 함유 제제",
     "type": "안전성 정보",
     "status": "진행중",
     "reflectDate": "",
     "stage": "변경명령(안) 의견조회",
-    "regDate": "2026-12-01",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260207&infoClassCode=2"
+    "regDate": "2026-12-02",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260197&infoClassCode=2"
   },
   {
     "key": "20260236/3",
@@ -22,6 +22,18 @@
     "stage": "사전예고",
     "regDate": "2026-12-01",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260236&infoClassCode=3"
+  },
+  {
+    "key": "20260207/2",
+    "infoNo": "20260207",
+    "infoClassCode": "2",
+    "title": "갈근탕 함유 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-12-01",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260207&infoClassCode=2"
   },
   {
     "key": "20260266/2",
@@ -96,18 +108,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260226&infoClassCode=2"
   },
   {
-    "key": "20260241/3",
-    "infoNo": "20260241",
-    "infoClassCode": "3",
-    "title": "오시머티닙 성분 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "사전예고",
-    "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260241&infoClassCode=3"
-  },
-  {
     "key": "20260245/2",
     "infoNo": "20260245",
     "infoClassCode": "2",
@@ -118,42 +118,6 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-24",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260245&infoClassCode=2"
-  },
-  {
-    "key": "20260260/2",
-    "infoNo": "20260260",
-    "infoClassCode": "2",
-    "title": "메트포르민 함유 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
-    "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260260&infoClassCode=2"
-  },
-  {
-    "key": "20260197/2",
-    "infoNo": "20260197",
-    "infoClassCode": "2",
-    "title": "디멘히드리네이트 함유 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
-    "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260197&infoClassCode=2"
-  },
-  {
-    "key": "20260169/3",
-    "infoNo": "20260169",
-    "infoClassCode": "3",
-    "title": "비타민 E 함유 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "사전예고",
-    "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260169&infoClassCode=3"
   },
   {
     "key": "20260261/2",
@@ -168,16 +132,40 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260261&infoClassCode=2"
   },
   {
-    "key": "20260259/2",
-    "infoNo": "20260259",
+    "key": "20260260/2",
+    "infoNo": "20260260",
     "infoClassCode": "2",
-    "title": "네비보롤·로수바스타틴 복합제",
-    "type": "신약 등의 재심사",
+    "title": "메트포르민 함유 제제",
+    "type": "안전성 정보",
     "status": "진행중",
     "reflectDate": "",
     "stage": "변경명령(안) 의견조회",
-    "regDate": "2026-11-23",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260259&infoClassCode=2"
+    "regDate": "2026-11-24",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260260&infoClassCode=2"
+  },
+  {
+    "key": "20260169/3",
+    "infoNo": "20260169",
+    "infoClassCode": "3",
+    "title": "비타민 E 함유 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "사전예고",
+    "regDate": "2026-11-24",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260169&infoClassCode=3"
+  },
+  {
+    "key": "20260241/3",
+    "infoNo": "20260241",
+    "infoClassCode": "3",
+    "title": "오시머티닙 성분 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "사전예고",
+    "regDate": "2026-11-24",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260241&infoClassCode=3"
   },
   {
     "key": "20260235/4",
@@ -190,6 +178,18 @@
     "stage": "변경명령",
     "regDate": "2026-11-23",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260235&infoClassCode=4"
+  },
+  {
+    "key": "20260259/2",
+    "infoNo": "20260259",
+    "infoClassCode": "2",
+    "title": "네비보롤·로수바스타틴 복합제",
+    "type": "신약 등의 재심사",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-11-23",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260259&infoClassCode=2"
   },
   {
     "key": "20260244/3",
