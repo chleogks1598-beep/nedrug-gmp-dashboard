@@ -29014,8 +29014,9 @@
    "office": "광주청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false,
-  "updatedAt": "2026-08-20"
+  "delisted": true,
+  "updatedAt": "2026-08-20",
+  "delistedAt": "2026-12-02"
  },
  {
   "key": "202302238",
@@ -29043,8 +29044,9 @@
    "office": "광주청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false,
-  "updatedAt": "2026-08-20"
+  "delisted": true,
+  "updatedAt": "2026-08-20",
+  "delistedAt": "2026-12-02"
  },
  {
   "key": "202302236",
