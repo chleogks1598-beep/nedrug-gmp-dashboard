@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "key": "m_891/46086",
+   "board": "m_891",
+   "boardName": "대전청 공지사항",
+   "seq": "46086",
+   "title": "의료제품 GMP 소식지-GMP 우체통 2026년 11월호 발간 배포",
+   "date": "2026-12-02",
+   "url": "https://www.mfds.go.kr/brd/m_891/view.do?seq=46086",
+   "kw": [],
+   "firstSeen": "2026-12-02T00:30:41.070Z"
+  },
+  {
    "key": "m_74/45261",
    "board": "m_74",
    "boardName": "식약처 공지사항",
