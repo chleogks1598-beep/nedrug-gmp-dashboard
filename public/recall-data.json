@@ -27921,7 +27921,8 @@
    "office": "광주청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false
+  "delisted": true,
+  "delistedAt": "2026-12-04"
  },
  {
   "key": "202302283",
@@ -27949,7 +27950,8 @@
    "office": "광주청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false
+  "delisted": true,
+  "delistedAt": "2026-12-04"
  },
  {
   "key": "202302282",
@@ -27977,8 +27979,9 @@
    "office": "서울청 의약품안전관리과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false,
-  "updatedAt": "2026-11-11"
+  "delisted": true,
+  "updatedAt": "2026-11-11",
+  "delistedAt": "2026-12-04"
  },
  {
   "key": "202302266",
@@ -28006,7 +28009,8 @@
    "office": "경인청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false
+  "delisted": true,
+  "delistedAt": "2026-12-04"
  },
  {
   "key": "202302264",
@@ -28034,7 +28038,8 @@
    "office": "경인청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false
+  "delisted": true,
+  "delistedAt": "2026-12-04"
  },
  {
   "key": "202302263",
@@ -28062,7 +28067,8 @@
    "office": "경인청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false
+  "delisted": true,
+  "delistedAt": "2026-12-04"
  },
  {
   "key": "202302280",
