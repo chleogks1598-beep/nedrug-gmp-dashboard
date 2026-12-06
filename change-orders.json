@@ -1,15 +1,15 @@
 [
   {
-    "key": "20260257/4",
-    "infoNo": "20260257",
-    "infoClassCode": "4",
-    "title": "덱사메타손 성분 제제",
+    "key": "20260271/2",
+    "infoNo": "20260271",
+    "infoClassCode": "2",
+    "title": "발라시클로비르 성분 제제",
     "type": "안전성 정보",
-    "status": "종결",
-    "reflectDate": "2027-03-04",
-    "stage": "변경명령",
-    "regDate": "2026-12-04",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260257&infoClassCode=4"
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-12-07",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260271&infoClassCode=2"
   },
   {
     "key": "20260256/4",
@@ -17,10 +17,10 @@
     "infoClassCode": "4",
     "title": "트리플루리딘·티피라실염산염 성분 제제",
     "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
+    "status": "종결",
+    "reflectDate": "2027-03-04",
     "stage": "변경명령",
-    "regDate": "2026-12-04",
+    "regDate": "2026-12-07",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260256&infoClassCode=4"
   },
   {
@@ -34,6 +34,18 @@
     "stage": "변경명령",
     "regDate": "2026-12-04",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260258&infoClassCode=4"
+  },
+  {
+    "key": "20260257/4",
+    "infoNo": "20260257",
+    "infoClassCode": "4",
+    "title": "덱사메타손 성분 제제",
+    "type": "안전성 정보",
+    "status": "종결",
+    "reflectDate": "2027-03-04",
+    "stage": "변경명령",
+    "regDate": "2026-12-04",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260257&infoClassCode=4"
   },
   {
     "key": "20260270/2",
@@ -108,16 +120,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260266&infoClassCode=2"
   },
   {
-    "key": "20260262/2",
-    "infoNo": "20260262",
-    "infoClassCode": "2",
-    "title": "티피라실·트리플루리딘 복합제",
-    "type": "신약 등의 재심사",
+    "key": "20260192/3",
+    "infoNo": "20260192",
+    "infoClassCode": "3",
+    "title": "클로자핀 성분 제제",
+    "type": "안전성 정보",
     "status": "진행중",
     "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
+    "stage": "사전예고",
     "regDate": "2026-11-26",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260262&infoClassCode=2"
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260192&infoClassCode=3"
   },
   {
     "key": "20260210/3",
@@ -132,16 +144,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260210&infoClassCode=3"
   },
   {
-    "key": "20260192/3",
-    "infoNo": "20260192",
-    "infoClassCode": "3",
-    "title": "클로자핀 성분 제제",
-    "type": "안전성 정보",
+    "key": "20260262/2",
+    "infoNo": "20260262",
+    "infoClassCode": "2",
+    "title": "티피라실·트리플루리딘 복합제",
+    "type": "신약 등의 재심사",
     "status": "진행중",
     "reflectDate": "",
-    "stage": "사전예고",
+    "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-26",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260192&infoClassCode=3"
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260262&infoClassCode=2"
   },
   {
     "key": "20260243/4",
@@ -180,30 +192,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260226&infoClassCode=2"
   },
   {
-    "key": "20260241/3",
-    "infoNo": "20260241",
-    "infoClassCode": "3",
-    "title": "오시머티닙 성분 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "사전예고",
-    "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260241&infoClassCode=3"
-  },
-  {
-    "key": "20260245/2",
-    "infoNo": "20260245",
-    "infoClassCode": "2",
-    "title": "라미부딘·돌루테그라비르나트륨 복합제",
-    "type": "신약 등의 재심사",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
-    "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260245&infoClassCode=2"
-  },
-  {
     "key": "20260260/2",
     "infoNo": "20260260",
     "infoClassCode": "2",
@@ -216,6 +204,18 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260260&infoClassCode=2"
   },
   {
+    "key": "20260241/3",
+    "infoNo": "20260241",
+    "infoClassCode": "3",
+    "title": "오시머티닙 성분 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "사전예고",
+    "regDate": "2026-11-24",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260241&infoClassCode=3"
+  },
+  {
     "key": "20260261/2",
     "infoNo": "20260261",
     "infoClassCode": "2",
@@ -226,6 +226,18 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-24",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260261&infoClassCode=2"
+  },
+  {
+    "key": "20260245/2",
+    "infoNo": "20260245",
+    "infoClassCode": "2",
+    "title": "라미부딘·돌루테그라비르나트륨 복합제",
+    "type": "신약 등의 재심사",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-11-24",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260245&infoClassCode=2"
   },
   {
     "key": "20260259/2",
