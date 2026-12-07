@@ -67,6 +67,57 @@ export function healWorkingCopy(git, log, ROOT) {
   log(`충돌 복구 완료 — 보관 위치 .conflict/${path.basename(dir)}`);
 }
 
+// pull --rebase 가 '이미 커밋된' 로컬 변경 때문에 충돌했을 때 그 회차 안에서 푼다.
+//
+// 2026-12-04~07 정지 원인: 변경명령 단계가 신규 건을 로컬 커밋한 직후(푸시 전) PC 가 꺼졌고,
+// 주말 동안 Actions 안전망이 같은 change-orders.json 을 갱신했다. 그 뒤 매 실행이
+// rebase 충돌 → healWorkingCopy 가 --abort → 다음 pull 에서 또 충돌을 반복했다
+// (abort 는 커밋을 되살릴 뿐 충돌 원인을 없애지 못한다).
+// 충돌 파일이 전부 러너가 다시 만드는 데이터면 원격(HEAD — rebase 중엔 원격 쪽) 내용을 택한다.
+// 다음 수집이 최신 상태를 다시 만들고 기준선과 비교하므로 알림은 빠지지 않는다.
+// 같은 커밋의 다른(충돌 안 난) 파일은 그대로 살린다. 로컬 내용은 .conflict/ 에 보관.
+function resolveRebaseConflict(git, log, ROOT) {
+  const gitDir = path.join(ROOT, ".git");
+  const inRebase = () => fs.existsSync(path.join(gitDir, "rebase-merge")) || fs.existsSync(path.join(gitDir, "rebase-apply"));
+  if (!inRebase()) return false;
+
+  for (let round = 0; round < 20 && inRebase(); round++) {
+    const unmerged = [...new Set(git(["diff", "--name-only", "--diff-filter=U"]).split(/\r?\n/).filter(Boolean))];
+    if (!unmerged.length) return false; // 우리가 아는 상황이 아니다 — 호출자가 실패 처리
+    const manual = unmerged.filter(rel => !REGENERATED(rel));
+    if (manual.length) {
+      git(["rebase", "--abort"]);
+      throw new Error(`rebase 충돌 파일 중 자동 복구 대상이 아닌 것이 있다 — 직접 확인 필요: ${manual.join(", ")}`);
+    }
+    const dir = path.join(ROOT, ".conflict", `${Date.now()}-rebase`);
+    for (const rel of unmerged) {
+      try {
+        const local = git(["show", `REBASE_HEAD:${rel}`]);
+        fs.mkdirSync(path.dirname(path.join(dir, rel)), { recursive: true });
+        fs.writeFileSync(path.join(dir, rel), local);
+      } catch { /* 로컬 쪽에서 삭제된 파일 등 — 보관할 내용 없음 */ }
+    }
+    log(`rebase 충돌 ${unmerged.length}건(이미 커밋된 로컬 데이터) — 원격 쪽 내용을 택한다(로컬은 .conflict/${path.basename(dir)}): ${unmerged.join(", ")}`);
+    git(["checkout", "HEAD", "--", ...unmerged]);
+    git(["add", "--", ...unmerged]);
+    // 충돌 파일만 있던 커밋은 비게 되므로 continue 대신 skip 해야 한다.
+    // 다음 커밋에서 또 충돌하면 git 이 0 이 아닌 코드로 끝난다 — 루프가 다시 푼다.
+    const staged = git(["diff", "--cached", "--name-only"]);
+    try {
+      if (staged) git(["-c", "core.editor=true", "rebase", "--continue"]);
+      else git(["rebase", "--skip"]);
+    } catch { /* 다음 회차에서 상태를 다시 본다 */ }
+  }
+  if (inRebase()) {
+    git(["rebase", "--abort"]);
+    throw new Error("rebase 충돌을 20회 안에 풀지 못했다 — 직접 확인 필요");
+  }
+  // rebase 가 끝나면 autostash 를 되돌리다 다시 충돌할 수 있다 — 기존 복구에 맡긴다.
+  healWorkingCopy(git, log, ROOT);
+  log("rebase 충돌 자동 복구 완료");
+  return true;
+}
+
 // git: (args[]) => stdout, log: (msg) => void, ROOT: 저장소 경로
 export function syncPull(git, log, ROOT) {
   healWorkingCopy(git, log, ROOT);
@@ -78,6 +129,7 @@ export function syncPull(git, log, ROOT) {
     healWorkingCopy(git, log, ROOT);
     return;
   } catch (e) {
+    if (resolveRebaseConflict(git, log, ROOT)) return;
     const blocked = blockedPaths(`${e.stderr || ""}\n${e.stdout || ""}\n${e.message || ""}`);
     if (!blocked.length) throw e; // 우리가 아는 상황이 아니면 그대로 실패시킨다
 
