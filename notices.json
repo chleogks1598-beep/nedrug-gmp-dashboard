@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "key": "m_74/45264",
+   "board": "m_74",
+   "boardName": "식약처 공지사항",
+   "seq": "45264",
+   "title": "제14기 의약품안전지킴이 모집",
+   "date": "2026-12-07",
+   "url": "https://www.mfds.go.kr/brd/m_74/view.do?seq=45264",
+   "kw": [],
+   "firstSeen": "2026-12-07T04:30:41.337Z"
+  },
+  {
    "key": "m_74/45263",
    "board": "m_74",
    "boardName": "식약처 공지사항",
