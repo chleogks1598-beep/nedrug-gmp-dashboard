@@ -1,15 +1,27 @@
 [
   {
-    "key": "20260271/2",
-    "infoNo": "20260271",
-    "infoClassCode": "2",
-    "title": "발라시클로비르 성분 제제",
+    "key": "20260258/4",
+    "infoNo": "20260258",
+    "infoClassCode": "4",
+    "title": "메토트렉세이트 성분 제제",
     "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
+    "status": "종결",
+    "reflectDate": "2027-03-04",
+    "stage": "변경명령",
     "regDate": "2026-12-07",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260271&infoClassCode=2"
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260258&infoClassCode=4"
+  },
+  {
+    "key": "20260257/4",
+    "infoNo": "20260257",
+    "infoClassCode": "4",
+    "title": "덱사메타손 성분 제제",
+    "type": "안전성 정보",
+    "status": "종결",
+    "reflectDate": "2027-03-04",
+    "stage": "변경명령",
+    "regDate": "2026-12-07",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260257&infoClassCode=4"
   },
   {
     "key": "20260256/4",
@@ -24,28 +36,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260256&infoClassCode=4"
   },
   {
-    "key": "20260258/4",
-    "infoNo": "20260258",
-    "infoClassCode": "4",
-    "title": "메토트렉세이트 성분 제제",
+    "key": "20260271/2",
+    "infoNo": "20260271",
+    "infoClassCode": "2",
+    "title": "발라시클로비르 성분 제제",
     "type": "안전성 정보",
-    "status": "종결",
-    "reflectDate": "2027-03-04",
-    "stage": "변경명령",
-    "regDate": "2026-12-04",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260258&infoClassCode=4"
-  },
-  {
-    "key": "20260257/4",
-    "infoNo": "20260257",
-    "infoClassCode": "4",
-    "title": "덱사메타손 성분 제제",
-    "type": "안전성 정보",
-    "status": "종결",
-    "reflectDate": "2027-03-04",
-    "stage": "변경명령",
-    "regDate": "2026-12-04",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260257&infoClassCode=4"
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-12-07",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260271&infoClassCode=2"
   },
   {
     "key": "20260270/2",
@@ -84,18 +84,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260197&infoClassCode=2"
   },
   {
-    "key": "20260207/2",
-    "infoNo": "20260207",
-    "infoClassCode": "2",
-    "title": "갈근탕 함유 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
-    "regDate": "2026-12-01",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260207&infoClassCode=2"
-  },
-  {
     "key": "20260236/3",
     "infoNo": "20260236",
     "infoClassCode": "3",
@@ -108,6 +96,18 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260236&infoClassCode=3"
   },
   {
+    "key": "20260207/2",
+    "infoNo": "20260207",
+    "infoClassCode": "2",
+    "title": "갈근탕 함유 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-12-01",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260207&infoClassCode=2"
+  },
+  {
     "key": "20260266/2",
     "infoNo": "20260266",
     "infoClassCode": "2",
@@ -118,18 +118,6 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-30",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260266&infoClassCode=2"
-  },
-  {
-    "key": "20260192/3",
-    "infoNo": "20260192",
-    "infoClassCode": "3",
-    "title": "클로자핀 성분 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "사전예고",
-    "regDate": "2026-11-26",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260192&infoClassCode=3"
   },
   {
     "key": "20260210/3",
@@ -154,6 +142,18 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-26",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260262&infoClassCode=2"
+  },
+  {
+    "key": "20260192/3",
+    "infoNo": "20260192",
+    "infoClassCode": "3",
+    "title": "클로자핀 성분 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "사전예고",
+    "regDate": "2026-11-26",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260192&infoClassCode=3"
   },
   {
     "key": "20260243/4",
