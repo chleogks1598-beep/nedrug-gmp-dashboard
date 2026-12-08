@@ -26255,55 +26255,6 @@
   },
   {
     "seq": 602,
-    "docId": "1OyiGZ6Fpy9",
-    "prePost": "사후",
-    "type": "완제(단일)",
-    "country": "독일",
-    "site": "Haupt Pharma Wülfing GmbH",
-    "address": "Bethelner Landstraße 18, D-31028 Gronau/Leine, Germany",
-    "inspStart": "2024-02-20",
-    "inspEnd": "2024-02-22",
-    "regDate": "2024-04-30",
-    "forms": [],
-    "sterile": "비무균",
-    "archiveFile": "1OyiGZ6Fpy9.pdf",
-    "officialClass": "기타 4건",
-    "officialCount": 4,
-    "result": "지적사항 있음",
-    "defCount": 4,
-    "deficiencies": [
-      {
-        "field": "시설관리",
-        "gubun": "기타",
-        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제4호",
-        "summary": "작업소 내 온·습도 센서 위치를 적절하게 설정할 것",
-        "remark": ""
-      },
-      {
-        "field": "시설관리",
-        "gubun": "기타",
-        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제4호",
-        "summary": "제조공정 중 온·습도가 적절하게 유지될 수 있도록 관리할 것",
-        "remark": ""
-      },
-      {
-        "field": "밸리데이션",
-        "gubun": "기타",
-        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제12호",
-        "summary": "수동 세척하는 설비에 대한 밸리데이션 주기를 적절하게 설정할 것",
-        "remark": ""
-      },
-      {
-        "field": "밸리데이션",
-        "gubun": "기타",
-        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제12호",
-        "summary": "제조장비의 세척 검증을 적절하게 수행할 것",
-        "remark": ""
-      }
-    ]
-  },
-  {
-    "seq": 603,
     "docId": "1OyiGZ6FoW5",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26345,7 +26296,7 @@
     ]
   },
   {
-    "seq": 604,
+    "seq": 603,
     "docId": "1OyiGZ6FnR0",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26363,7 +26314,7 @@
     "deficiencies": []
   },
   {
-    "seq": 605,
+    "seq": 604,
     "docId": "1OyiGZ6Fe2N",
     "prePost": "사후",
     "type": "완제+원료(겸업)",
@@ -26440,7 +26391,7 @@
     ]
   },
   {
-    "seq": 606,
+    "seq": 605,
     "docId": "1OwUAfH9aJN",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26458,7 +26409,7 @@
     "deficiencies": []
   },
   {
-    "seq": 607,
+    "seq": 606,
     "docId": "1OwUAfH9a2m",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26476,7 +26427,7 @@
     "deficiencies": []
   },
   {
-    "seq": 608,
+    "seq": 607,
     "docId": "1OvxT5W4mTn",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26609,7 +26560,7 @@
     ]
   },
   {
-    "seq": 609,
+    "seq": 608,
     "docId": "1OtAeDkgPxM",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -26627,7 +26578,7 @@
     "deficiencies": []
   },
   {
-    "seq": 610,
+    "seq": 609,
     "docId": "1Os1QfRkNkd",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26645,7 +26596,7 @@
     "deficiencies": []
   },
   {
-    "seq": 611,
+    "seq": 610,
     "docId": "1Os1QfRkNgM",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26663,7 +26614,7 @@
     "deficiencies": []
   },
   {
-    "seq": 612,
+    "seq": 611,
     "docId": "1Os1QfRkNcd",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26681,7 +26632,7 @@
     "deficiencies": []
   },
   {
-    "seq": 613,
+    "seq": 612,
     "docId": "1Os1QfRkNSu",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26699,7 +26650,7 @@
     "deficiencies": []
   },
   {
-    "seq": 614,
+    "seq": 613,
     "docId": "1Orz9gcU3zh",
     "prePost": "사후",
     "type": "해당없음",
@@ -26717,7 +26668,7 @@
     "deficiencies": []
   },
   {
-    "seq": 615,
+    "seq": 614,
     "docId": "1Orz9gcU3vB",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26735,7 +26686,7 @@
     "deficiencies": []
   },
   {
-    "seq": 616,
+    "seq": 615,
     "docId": "1Orz9gcU3uI",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26753,7 +26704,7 @@
     "deficiencies": []
   },
   {
-    "seq": 617,
+    "seq": 616,
     "docId": "1Orz9gcU3pE",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26771,7 +26722,7 @@
     "deficiencies": []
   },
   {
-    "seq": 618,
+    "seq": 617,
     "docId": "1Orz9gcU3i9",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26789,7 +26740,7 @@
     "deficiencies": []
   },
   {
-    "seq": 619,
+    "seq": 618,
     "docId": "1Orz9gcU3fs",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26807,7 +26758,7 @@
     "deficiencies": []
   },
   {
-    "seq": 620,
+    "seq": 619,
     "docId": "1Orz9gcU3dH",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26825,7 +26776,7 @@
     "deficiencies": []
   },
   {
-    "seq": 621,
+    "seq": 620,
     "docId": "1OpiJDMezkF",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26843,7 +26794,7 @@
     "deficiencies": []
   },
   {
-    "seq": 622,
+    "seq": 621,
     "docId": "1OpiJDMexUd",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26871,7 +26822,7 @@
     ]
   },
   {
-    "seq": 623,
+    "seq": 622,
     "docId": "1OoAc19n94V",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26889,7 +26840,7 @@
     "deficiencies": []
   },
   {
-    "seq": 624,
+    "seq": 623,
     "docId": "1Oo6LYA-jnH",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26907,7 +26858,7 @@
     "deficiencies": []
   },
   {
-    "seq": 625,
+    "seq": 624,
     "docId": "1Oo1IQuC-xo",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26925,7 +26876,7 @@
     "deficiencies": []
   },
   {
-    "seq": 626,
+    "seq": 625,
     "docId": "1Oo1IQuCrB_",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -26943,7 +26894,7 @@
     "deficiencies": []
   },
   {
-    "seq": 627,
+    "seq": 626,
     "docId": "1Oo1IQuCr7_",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26961,7 +26912,7 @@
     "deficiencies": []
   },
   {
-    "seq": 628,
+    "seq": 627,
     "docId": "1Oo1IQuCqtx",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26979,7 +26930,7 @@
     "deficiencies": []
   },
   {
-    "seq": 629,
+    "seq": 628,
     "docId": "1Oo1IQuCqQb",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -26997,7 +26948,7 @@
     "deficiencies": []
   },
   {
-    "seq": 630,
+    "seq": 629,
     "docId": "1Oo1IQuCqNS",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27015,7 +26966,7 @@
     "deficiencies": []
   },
   {
-    "seq": 631,
+    "seq": 630,
     "docId": "1Oo1IQuCqCj",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27033,7 +26984,7 @@
     "deficiencies": []
   },
   {
-    "seq": 632,
+    "seq": 631,
     "docId": "1OmyYmOOkIs",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27110,7 +27061,7 @@
     ]
   },
   {
-    "seq": 633,
+    "seq": 632,
     "docId": "1OhsJNgvcxu",
     "prePost": "사후",
     "type": "해당없음",
@@ -27128,7 +27079,7 @@
     "deficiencies": []
   },
   {
-    "seq": 634,
+    "seq": 633,
     "docId": "1OhKRKb0i-n",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -27146,7 +27097,7 @@
     "deficiencies": []
   },
   {
-    "seq": 635,
+    "seq": 634,
     "docId": "1OhF57vNnQ6",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -27164,7 +27115,7 @@
     "deficiencies": []
   },
   {
-    "seq": 636,
+    "seq": 635,
     "docId": "1OhF57vNnIu",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -27182,7 +27133,7 @@
     "deficiencies": []
   },
   {
-    "seq": 637,
+    "seq": 636,
     "docId": "1OhF57vNm_X",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27200,7 +27151,7 @@
     "deficiencies": []
   },
   {
-    "seq": 638,
+    "seq": 637,
     "docId": "1OhF57vNmqZ",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27218,7 +27169,7 @@
     "deficiencies": []
   },
   {
-    "seq": 639,
+    "seq": 638,
     "docId": "1OhF57vNkQm",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27236,7 +27187,7 @@
     "deficiencies": []
   },
   {
-    "seq": 640,
+    "seq": 639,
     "docId": "1OfilpYPYVb",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -27254,7 +27205,7 @@
     "deficiencies": []
   },
   {
-    "seq": 641,
+    "seq": 640,
     "docId": "1OfUcpQ6HK4",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -27272,7 +27223,7 @@
     "deficiencies": []
   },
   {
-    "seq": 642,
+    "seq": 641,
     "docId": "1OfUcpQ67gI",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -27290,7 +27241,7 @@
     "deficiencies": []
   },
   {
-    "seq": 643,
+    "seq": 642,
     "docId": "1OfUcpQ677N",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -27308,7 +27259,7 @@
     "deficiencies": []
   },
   {
-    "seq": 644,
+    "seq": 643,
     "docId": "1OehHUIE4Ih",
     "prePost": "사전",
     "type": "완제(단일)",
@@ -27326,7 +27277,7 @@
     "deficiencies": []
   },
   {
-    "seq": 645,
+    "seq": 644,
     "docId": "1OeRELoVnSO",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27344,7 +27295,7 @@
     "deficiencies": []
   },
   {
-    "seq": 646,
+    "seq": 645,
     "docId": "1OeRELoVe73",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -27362,7 +27313,7 @@
     "deficiencies": []
   },
   {
-    "seq": 647,
+    "seq": 646,
     "docId": "1OeRELoVdDb",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27380,7 +27331,7 @@
     "deficiencies": []
   },
   {
-    "seq": 648,
+    "seq": 647,
     "docId": "1OeRELoVcMA",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27398,7 +27349,7 @@
     "deficiencies": []
   },
   {
-    "seq": 649,
+    "seq": 648,
     "docId": "1OeRELoVbQ0",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -27416,7 +27367,7 @@
     "deficiencies": []
   },
   {
-    "seq": 650,
+    "seq": 649,
     "docId": "1OeRELoVYV1",
     "prePost": "사후",
     "type": "완제+원료(겸업)",
@@ -27444,7 +27395,7 @@
     ]
   },
   {
-    "seq": 651,
+    "seq": 650,
     "docId": "1OeRELoVXM9",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27462,7 +27413,7 @@
     "deficiencies": []
   },
   {
-    "seq": 652,
+    "seq": 651,
     "docId": "1OeRELoVUuD",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27480,7 +27431,7 @@
     "deficiencies": []
   },
   {
-    "seq": 653,
+    "seq": 652,
     "docId": "1OeQ-A3TiOG",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27498,7 +27449,7 @@
     "deficiencies": []
   },
   {
-    "seq": 654,
+    "seq": 653,
     "docId": "1Oe79QK5tRa",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27516,7 +27467,7 @@
     "deficiencies": []
   },
   {
-    "seq": 655,
+    "seq": 654,
     "docId": "1OdylyCymBk",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27534,7 +27485,7 @@
     "deficiencies": []
   },
   {
-    "seq": 656,
+    "seq": 655,
     "docId": "1OdylyCyiqO",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27562,7 +27513,7 @@
     ]
   },
   {
-    "seq": 657,
+    "seq": 656,
     "docId": "1OdSbg17pMH",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -27580,7 +27531,7 @@
     "deficiencies": []
   },
   {
-    "seq": 658,
+    "seq": 657,
     "docId": "1OdOKTMzLbS",
     "prePost": "사전",
     "type": "완제(단일)",
@@ -27598,7 +27549,7 @@
     "deficiencies": []
   },
   {
-    "seq": 659,
+    "seq": 658,
     "docId": "1Oa0PkES4Nt",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27633,7 +27584,7 @@
     ]
   },
   {
-    "seq": 660,
+    "seq": 659,
     "docId": "1Oa0PkES3cm",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27675,7 +27626,7 @@
     ]
   },
   {
-    "seq": 661,
+    "seq": 660,
     "docId": "1OZ-Ie6Rxi2",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27693,7 +27644,7 @@
     "deficiencies": []
   },
   {
-    "seq": 662,
+    "seq": 661,
     "docId": "1OYlGy0XtIx",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27711,7 +27662,7 @@
     "deficiencies": []
   },
   {
-    "seq": 663,
+    "seq": 662,
     "docId": "1OYlGy0Xt3_",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27729,7 +27680,7 @@
     "deficiencies": []
   },
   {
-    "seq": 664,
+    "seq": 663,
     "docId": "1OYlGy0XoNr",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27747,7 +27698,7 @@
     "deficiencies": []
   },
   {
-    "seq": 665,
+    "seq": 664,
     "docId": "1OYlGy0Xnsr",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27765,7 +27716,7 @@
     "deficiencies": []
   },
   {
-    "seq": 666,
+    "seq": 665,
     "docId": "1OX11FkRGgq",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27783,7 +27734,7 @@
     "deficiencies": []
   },
   {
-    "seq": 667,
+    "seq": 666,
     "docId": "1OWEpCP2oPb",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27801,7 +27752,7 @@
     "deficiencies": []
   },
   {
-    "seq": 668,
+    "seq": 667,
     "docId": "1OWEpCP2AB-",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -27819,7 +27770,7 @@
     "deficiencies": []
   },
   {
-    "seq": 669,
+    "seq": 668,
     "docId": "1OWEpCP2A47",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27861,7 +27812,7 @@
     ]
   },
   {
-    "seq": 670,
+    "seq": 669,
     "docId": "1OWEpCP2A0i",
     "prePost": "사후",
     "type": "해당없음",
@@ -27879,7 +27830,7 @@
     "deficiencies": []
   },
   {
-    "seq": 671,
+    "seq": 670,
     "docId": "1OWEpCP2A05",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27897,7 +27848,7 @@
     "deficiencies": []
   },
   {
-    "seq": 672,
+    "seq": 671,
     "docId": "1OWEpCP29zW",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27915,7 +27866,7 @@
     "deficiencies": []
   },
   {
-    "seq": 673,
+    "seq": 672,
     "docId": "1OSntC_QwSP",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27943,7 +27894,7 @@
     ]
   },
   {
-    "seq": 674,
+    "seq": 673,
     "docId": "1OSntC_QwCO",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27961,7 +27912,7 @@
     "deficiencies": []
   },
   {
-    "seq": 675,
+    "seq": 674,
     "docId": "1OSntC_QtyR",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -27979,7 +27930,7 @@
     "deficiencies": []
   },
   {
-    "seq": 676,
+    "seq": 675,
     "docId": "1OS2oStCukL",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -27997,7 +27948,7 @@
     "deficiencies": []
   },
   {
-    "seq": 677,
+    "seq": 676,
     "docId": "1OS1FLU0jCo",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28015,7 +27966,7 @@
     "deficiencies": []
   },
   {
-    "seq": 678,
+    "seq": 677,
     "docId": "1ORvh9dW4gu",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28033,7 +27984,7 @@
     "deficiencies": []
   },
   {
-    "seq": 679,
+    "seq": 678,
     "docId": "1ORvh9dW41f",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28051,7 +28002,7 @@
     "deficiencies": []
   },
   {
-    "seq": 680,
+    "seq": 679,
     "docId": "1ORvh9dW37K",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28069,7 +28020,7 @@
     "deficiencies": []
   },
   {
-    "seq": 681,
+    "seq": 680,
     "docId": "1ORfAVWv7Qr",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28087,7 +28038,7 @@
     "deficiencies": []
   },
   {
-    "seq": 682,
+    "seq": 681,
     "docId": "1ORektF52ZE",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28105,7 +28056,7 @@
     "deficiencies": []
   },
   {
-    "seq": 683,
+    "seq": 682,
     "docId": "1OReJis_vqm",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28123,7 +28074,7 @@
     "deficiencies": []
   },
   {
-    "seq": 684,
+    "seq": 683,
     "docId": "1OReJis_bPk",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28141,7 +28092,7 @@
     "deficiencies": []
   },
   {
-    "seq": 685,
+    "seq": 684,
     "docId": "1ORdxzFh5W7",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28159,7 +28110,7 @@
     "deficiencies": []
   },
   {
-    "seq": 686,
+    "seq": 685,
     "docId": "1ORb67MC902",
     "prePost": "사전",
     "type": "완제(단일)",
@@ -28177,7 +28128,7 @@
     "deficiencies": []
   },
   {
-    "seq": 687,
+    "seq": 686,
     "docId": "1ORb67MC75Z",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28195,7 +28146,7 @@
     "deficiencies": []
   },
   {
-    "seq": 688,
+    "seq": 687,
     "docId": "1ORb67MC3MB",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28213,7 +28164,7 @@
     "deficiencies": []
   },
   {
-    "seq": 689,
+    "seq": 688,
     "docId": "1ORb67MC100",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28231,7 +28182,7 @@
     "deficiencies": []
   },
   {
-    "seq": 690,
+    "seq": 689,
     "docId": "1ORaRNM6x_R",
     "prePost": "사전",
     "type": "완제(단일)",
@@ -28249,7 +28200,7 @@
     "deficiencies": []
   },
   {
-    "seq": 691,
+    "seq": 690,
     "docId": "1ORaCOY0CYl",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28267,7 +28218,7 @@
     "deficiencies": []
   },
   {
-    "seq": 692,
+    "seq": 691,
     "docId": "1ORaCOY09GH",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28285,7 +28236,7 @@
     "deficiencies": []
   },
   {
-    "seq": 693,
+    "seq": 692,
     "docId": "1ORURS9GwgI",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28303,7 +28254,7 @@
     "deficiencies": []
   },
   {
-    "seq": 694,
+    "seq": 693,
     "docId": "1OR61byp2pw",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28321,7 +28272,7 @@
     "deficiencies": []
   },
   {
-    "seq": 695,
+    "seq": 694,
     "docId": "1OR61byp2gx",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28339,7 +28290,7 @@
     "deficiencies": []
   },
   {
-    "seq": 696,
+    "seq": 695,
     "docId": "1OR61byp2Wz",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28357,7 +28308,7 @@
     "deficiencies": []
   },
   {
-    "seq": 697,
+    "seq": 696,
     "docId": "1OR61byp2OX",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28375,7 +28326,7 @@
     "deficiencies": []
   },
   {
-    "seq": 698,
+    "seq": 697,
     "docId": "1OPtbB4FGS-",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28393,7 +28344,7 @@
     "deficiencies": []
   },
   {
-    "seq": 699,
+    "seq": 698,
     "docId": "1OOmFiNzrOg",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -28411,7 +28362,7 @@
     "deficiencies": []
   },
   {
-    "seq": 700,
+    "seq": 699,
     "docId": "1OOmFiNzr1z",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -28429,7 +28380,7 @@
     "deficiencies": []
   },
   {
-    "seq": 701,
+    "seq": 700,
     "docId": "1OOmFiNzqfw",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28447,7 +28398,7 @@
     "deficiencies": []
   },
   {
-    "seq": 702,
+    "seq": 701,
     "docId": "1OO6g7WHMic",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28465,7 +28416,7 @@
     "deficiencies": []
   },
   {
-    "seq": 703,
+    "seq": 702,
     "docId": "1OO6g7WHMae",
     "prePost": "사후",
     "type": "원료(단일)",
@@ -28483,7 +28434,7 @@
     "deficiencies": []
   },
   {
-    "seq": 704,
+    "seq": 703,
     "docId": "1OMLha-_xC9",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28501,7 +28452,7 @@
     "deficiencies": []
   },
   {
-    "seq": 705,
+    "seq": 704,
     "docId": "1OMBOuNTu3I",
     "prePost": "사전",
     "type": "완제(단일)",
@@ -28519,7 +28470,7 @@
     "deficiencies": []
   },
   {
-    "seq": 706,
+    "seq": 705,
     "docId": "1OMBOuNTr32",
     "prePost": "사전",
     "type": "원료(단일)",
@@ -28537,7 +28488,7 @@
     "deficiencies": []
   },
   {
-    "seq": 707,
+    "seq": 706,
     "docId": "1OMBOuNTpDF",
     "prePost": "사전",
     "type": "완제(단일)",
@@ -28555,7 +28506,7 @@
     "deficiencies": []
   },
   {
-    "seq": 708,
+    "seq": 707,
     "docId": "1OLXQ4p939J",
     "prePost": "사전",
     "type": "완제(단일)",
@@ -28573,7 +28524,7 @@
     "deficiencies": []
   },
   {
-    "seq": 709,
+    "seq": 708,
     "docId": "1OL3GadwmaH",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28591,7 +28542,7 @@
     "deficiencies": []
   },
   {
-    "seq": 710,
+    "seq": 709,
     "docId": "1OKpU3II0O1",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28609,7 +28560,7 @@
     "deficiencies": []
   },
   {
-    "seq": 711,
+    "seq": 710,
     "docId": "1OKpU3II00n",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28637,7 +28588,7 @@
     ]
   },
   {
-    "seq": 712,
+    "seq": 711,
     "docId": "1OKmP66JvEX",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28655,7 +28606,7 @@
     "deficiencies": []
   },
   {
-    "seq": 713,
+    "seq": 712,
     "docId": "1OKmP66Jv26",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28673,7 +28624,7 @@
     "deficiencies": []
   },
   {
-    "seq": 714,
+    "seq": 713,
     "docId": "1OJ2hqQvU-X",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28701,7 +28652,7 @@
     ]
   },
   {
-    "seq": 715,
+    "seq": 714,
     "docId": "1OJ2hqQvU_w",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28719,7 +28670,7 @@
     "deficiencies": []
   },
   {
-    "seq": 716,
+    "seq": 715,
     "docId": "1OHpKvYmuXS",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28737,7 +28688,7 @@
     "deficiencies": []
   },
   {
-    "seq": 717,
+    "seq": 716,
     "docId": "1OHpKvYmrbQ",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28755,7 +28706,7 @@
     "deficiencies": []
   },
   {
-    "seq": 718,
+    "seq": 717,
     "docId": "1OGnMFiPlgO",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28773,7 +28724,7 @@
     "deficiencies": []
   },
   {
-    "seq": 719,
+    "seq": 718,
     "docId": "1OGnMFiPjL9",
     "prePost": "사후",
     "type": "완제+원료(겸업)",
@@ -28791,7 +28742,7 @@
     "deficiencies": []
   },
   {
-    "seq": 720,
+    "seq": 719,
     "docId": "1OGmfTF1KKd",
     "prePost": "사후",
     "type": "완제+원료(겸업)",
@@ -28809,7 +28760,7 @@
     "deficiencies": []
   },
   {
-    "seq": 721,
+    "seq": 720,
     "docId": "1OGmQL0ZwIO",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28827,7 +28778,7 @@
     "deficiencies": []
   },
   {
-    "seq": 722,
+    "seq": 721,
     "docId": "1OGiiutK3Yu",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28845,7 +28796,7 @@
     "deficiencies": []
   },
   {
-    "seq": 723,
+    "seq": 722,
     "docId": "1OGiYmAfrnA",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28863,7 +28814,7 @@
     "deficiencies": []
   },
   {
-    "seq": 724,
+    "seq": 723,
     "docId": "1OGTO3wIGf-",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28881,7 +28832,7 @@
     "deficiencies": []
   },
   {
-    "seq": 725,
+    "seq": 724,
     "docId": "1OGTO3wI0_Q",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28899,7 +28850,7 @@
     "deficiencies": []
   },
   {
-    "seq": 726,
+    "seq": 725,
     "docId": "1OGSwu6Oz5V",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -28917,7 +28868,7 @@
     "deficiencies": []
   },
   {
-    "seq": 727,
+    "seq": 726,
     "docId": "1OGSwu6OoP0",
     "prePost": "사후",
     "type": "완제(단일)",
@@ -29387,6 +29338,57 @@
     ],
     "delisted": true,
     "delistedAt": "2026-12-01"
+  },
+  {
+    "seq": 602,
+    "docId": "1OyiGZ6Fpy9",
+    "prePost": "사후",
+    "type": "완제(단일)",
+    "country": "독일",
+    "site": "Haupt Pharma Wülfing GmbH",
+    "address": "Bethelner Landstraße 18, D-31028 Gronau/Leine, Germany",
+    "inspStart": "2024-02-20",
+    "inspEnd": "2024-02-22",
+    "regDate": "2024-04-30",
+    "forms": [],
+    "sterile": "비무균",
+    "archiveFile": "1OyiGZ6Fpy9.pdf",
+    "officialClass": "기타 4건",
+    "officialCount": 4,
+    "result": "지적사항 있음",
+    "defCount": 4,
+    "deficiencies": [
+      {
+        "field": "시설관리",
+        "gubun": "기타",
+        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제4호",
+        "summary": "작업소 내 온·습도 센서 위치를 적절하게 설정할 것",
+        "remark": ""
+      },
+      {
+        "field": "시설관리",
+        "gubun": "기타",
+        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제4호",
+        "summary": "제조공정 중 온·습도가 적절하게 유지될 수 있도록 관리할 것",
+        "remark": ""
+      },
+      {
+        "field": "밸리데이션",
+        "gubun": "기타",
+        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제12호",
+        "summary": "수동 세척하는 설비에 대한 밸리데이션 주기를 적절하게 설정할 것",
+        "remark": ""
+      },
+      {
+        "field": "밸리데이션",
+        "gubun": "기타",
+        "law": "의약품 등의 안전에 관한 규칙 [별표 1의2] 제12호",
+        "summary": "제조장비의 세척 검증을 적절하게 수행할 것",
+        "remark": ""
+      }
+    ],
+    "delisted": true,
+    "delistedAt": "2026-12-08"
   },
   {
     "seq": 587,
