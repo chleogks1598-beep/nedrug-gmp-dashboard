@@ -7212,20 +7212,8 @@
     "regDate": "2024-04-30"
   },
   {
-    "docId": "1OyiGZ6Fpy9",
-    "seq": 602,
-    "prePost": "사후",
-    "type": "완제(단일)",
-    "country": "독일",
-    "site": "Haupt Pharma Wülfing GmbH",
-    "address": "Bethelner Landstraße 18, D-31028 Gronau/Leine, Germany",
-    "inspStart": "2024-02-20",
-    "inspEnd": "2024-02-22",
-    "regDate": "2024-04-30"
-  },
-  {
     "docId": "1OyiGZ6FoW5",
-    "seq": 603,
+    "seq": 602,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "일본",
@@ -7237,7 +7225,7 @@
   },
   {
     "docId": "1OyiGZ6FnR0",
-    "seq": 604,
+    "seq": 603,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "중국",
@@ -7249,7 +7237,7 @@
   },
   {
     "docId": "1OyiGZ6Fe2N",
-    "seq": 605,
+    "seq": 604,
     "prePost": "사후",
     "type": "완제+원료(겸업)",
     "country": "중국",
@@ -7261,7 +7249,7 @@
   },
   {
     "docId": "1OwUAfH9aJN",
-    "seq": 606,
+    "seq": 605,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -7273,7 +7261,7 @@
   },
   {
     "docId": "1OwUAfH9a2m",
-    "seq": 607,
+    "seq": 606,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "이탈리아",
@@ -7285,7 +7273,7 @@
   },
   {
     "docId": "1OvxT5W4mTn",
-    "seq": 608,
+    "seq": 607,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -7297,7 +7285,7 @@
   },
   {
     "docId": "1OtAeDkgPxM",
-    "seq": 609,
+    "seq": 608,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -7309,7 +7297,7 @@
   },
   {
     "docId": "1Os1QfRkNkd",
-    "seq": 610,
+    "seq": 609,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -7321,7 +7309,7 @@
   },
   {
     "docId": "1Os1QfRkNgM",
-    "seq": 611,
+    "seq": 610,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "중국",
@@ -7333,7 +7321,7 @@
   },
   {
     "docId": "1Os1QfRkNcd",
-    "seq": 612,
+    "seq": 611,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "푸에르토리코",
@@ -7345,7 +7333,7 @@
   },
   {
     "docId": "1Os1QfRkNSu",
-    "seq": 613,
+    "seq": 612,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -7357,7 +7345,7 @@
   },
   {
     "docId": "1Orz9gcU3zh",
-    "seq": 614,
+    "seq": 613,
     "prePost": "사후",
     "type": "해당없음",
     "country": "중국",
@@ -7369,7 +7357,7 @@
   },
   {
     "docId": "1Orz9gcU3vB",
-    "seq": 615,
+    "seq": 614,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7381,7 +7369,7 @@
   },
   {
     "docId": "1Orz9gcU3uI",
-    "seq": 616,
+    "seq": 615,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "중국",
@@ -7393,7 +7381,7 @@
   },
   {
     "docId": "1Orz9gcU3pE",
-    "seq": 617,
+    "seq": 616,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7405,7 +7393,7 @@
   },
   {
     "docId": "1Orz9gcU3i9",
-    "seq": 618,
+    "seq": 617,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7417,7 +7405,7 @@
   },
   {
     "docId": "1Orz9gcU3fs",
-    "seq": 619,
+    "seq": 618,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7429,7 +7417,7 @@
   },
   {
     "docId": "1Orz9gcU3dH",
-    "seq": 620,
+    "seq": 619,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7441,7 +7429,7 @@
   },
   {
     "docId": "1OpiJDMezkF",
-    "seq": 621,
+    "seq": 620,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -7453,7 +7441,7 @@
   },
   {
     "docId": "1OpiJDMexUd",
-    "seq": 622,
+    "seq": 621,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -7465,7 +7453,7 @@
   },
   {
     "docId": "1OoAc19n94V",
-    "seq": 623,
+    "seq": 622,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -7477,7 +7465,7 @@
   },
   {
     "docId": "1Oo6LYA-jnH",
-    "seq": 624,
+    "seq": 623,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "이스라엘",
@@ -7489,7 +7477,7 @@
   },
   {
     "docId": "1Oo1IQuC-xo",
-    "seq": 625,
+    "seq": 624,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -7501,7 +7489,7 @@
   },
   {
     "docId": "1Oo1IQuCrB_",
-    "seq": 626,
+    "seq": 625,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "일본",
@@ -7513,7 +7501,7 @@
   },
   {
     "docId": "1Oo1IQuCr7_",
-    "seq": 627,
+    "seq": 626,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "중국",
@@ -7525,7 +7513,7 @@
   },
   {
     "docId": "1Oo1IQuCqtx",
-    "seq": 628,
+    "seq": 627,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "스페인",
@@ -7537,7 +7525,7 @@
   },
   {
     "docId": "1Oo1IQuCqQb",
-    "seq": 629,
+    "seq": 628,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "영국",
@@ -7549,7 +7537,7 @@
   },
   {
     "docId": "1Oo1IQuCqNS",
-    "seq": 630,
+    "seq": 629,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -7561,7 +7549,7 @@
   },
   {
     "docId": "1Oo1IQuCqCj",
-    "seq": 631,
+    "seq": 630,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "네덜란드",
@@ -7573,7 +7561,7 @@
   },
   {
     "docId": "1OmyYmOOkIs",
-    "seq": 632,
+    "seq": 631,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -7585,7 +7573,7 @@
   },
   {
     "docId": "1OhsJNgvcxu",
-    "seq": 633,
+    "seq": 632,
     "prePost": "사후",
     "type": "해당없음",
     "country": "중국",
@@ -7597,7 +7585,7 @@
   },
   {
     "docId": "1OhKRKb0i-n",
-    "seq": 634,
+    "seq": 633,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7609,7 +7597,7 @@
   },
   {
     "docId": "1OhF57vNnQ6",
-    "seq": 635,
+    "seq": 634,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7621,7 +7609,7 @@
   },
   {
     "docId": "1OhF57vNnIu",
-    "seq": 636,
+    "seq": 635,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -7633,7 +7621,7 @@
   },
   {
     "docId": "1OhF57vNm_X",
-    "seq": 637,
+    "seq": 636,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "캐나다",
@@ -7645,7 +7633,7 @@
   },
   {
     "docId": "1OhF57vNmqZ",
-    "seq": 638,
+    "seq": 637,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "아일랜드",
@@ -7657,7 +7645,7 @@
   },
   {
     "docId": "1OhF57vNkQm",
-    "seq": 639,
+    "seq": 638,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "중국",
@@ -7669,7 +7657,7 @@
   },
   {
     "docId": "1OfilpYPYVb",
-    "seq": 640,
+    "seq": 639,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -7681,7 +7669,7 @@
   },
   {
     "docId": "1OfUcpQ6HK4",
-    "seq": 641,
+    "seq": 640,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -7693,7 +7681,7 @@
   },
   {
     "docId": "1OfUcpQ67gI",
-    "seq": 642,
+    "seq": 641,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -7705,7 +7693,7 @@
   },
   {
     "docId": "1OfUcpQ677N",
-    "seq": 643,
+    "seq": 642,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -7717,7 +7705,7 @@
   },
   {
     "docId": "1OehHUIE4Ih",
-    "seq": 644,
+    "seq": 643,
     "prePost": "사전",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -7729,7 +7717,7 @@
   },
   {
     "docId": "1OeRELoVnSO",
-    "seq": 645,
+    "seq": 644,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "아일랜드",
@@ -7741,7 +7729,7 @@
   },
   {
     "docId": "1OeRELoVe73",
-    "seq": 646,
+    "seq": 645,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "중국",
@@ -7753,7 +7741,7 @@
   },
   {
     "docId": "1OeRELoVdDb",
-    "seq": 647,
+    "seq": 646,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -7765,7 +7753,7 @@
   },
   {
     "docId": "1OeRELoVcMA",
-    "seq": 648,
+    "seq": 647,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -7777,7 +7765,7 @@
   },
   {
     "docId": "1OeRELoVbQ0",
-    "seq": 649,
+    "seq": 648,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "이탈리아",
@@ -7789,7 +7777,7 @@
   },
   {
     "docId": "1OeRELoVYV1",
-    "seq": 650,
+    "seq": 649,
     "prePost": "사후",
     "type": "완제+원료(겸업)",
     "country": "미국",
@@ -7801,7 +7789,7 @@
   },
   {
     "docId": "1OeRELoVXM9",
-    "seq": 651,
+    "seq": 650,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "푸에르토리코",
@@ -7813,7 +7801,7 @@
   },
   {
     "docId": "1OeRELoVUuD",
-    "seq": 652,
+    "seq": 651,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -7825,7 +7813,7 @@
   },
   {
     "docId": "1OeQ-A3TiOG",
-    "seq": 653,
+    "seq": 652,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -7837,7 +7825,7 @@
   },
   {
     "docId": "1Oe79QK5tRa",
-    "seq": 654,
+    "seq": 653,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "그리스",
@@ -7849,7 +7837,7 @@
   },
   {
     "docId": "1OdylyCymBk",
-    "seq": 655,
+    "seq": 654,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "영국",
@@ -7861,7 +7849,7 @@
   },
   {
     "docId": "1OdylyCyiqO",
-    "seq": 656,
+    "seq": 655,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -7873,7 +7861,7 @@
   },
   {
     "docId": "1OdSbg17pMH",
-    "seq": 657,
+    "seq": 656,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -7885,7 +7873,7 @@
   },
   {
     "docId": "1OdOKTMzLbS",
-    "seq": 658,
+    "seq": 657,
     "prePost": "사전",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -7897,7 +7885,7 @@
   },
   {
     "docId": "1Oa0PkES4Nt",
-    "seq": 659,
+    "seq": 658,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대만",
@@ -7909,7 +7897,7 @@
   },
   {
     "docId": "1Oa0PkES3cm",
-    "seq": 660,
+    "seq": 659,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -7921,7 +7909,7 @@
   },
   {
     "docId": "1OZ-Ie6Rxi2",
-    "seq": 661,
+    "seq": 660,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "일본",
@@ -7933,7 +7921,7 @@
   },
   {
     "docId": "1OYlGy0XtIx",
-    "seq": 662,
+    "seq": 661,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "일본",
@@ -7945,7 +7933,7 @@
   },
   {
     "docId": "1OYlGy0Xt3_",
-    "seq": 663,
+    "seq": 662,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -7957,7 +7945,7 @@
   },
   {
     "docId": "1OYlGy0XoNr",
-    "seq": 664,
+    "seq": 663,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "스페인",
@@ -7969,7 +7957,7 @@
   },
   {
     "docId": "1OYlGy0Xnsr",
-    "seq": 665,
+    "seq": 664,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -7981,7 +7969,7 @@
   },
   {
     "docId": "1OX11FkRGgq",
-    "seq": 666,
+    "seq": 665,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -7993,7 +7981,7 @@
   },
   {
     "docId": "1OWEpCP2oPb",
-    "seq": 667,
+    "seq": 666,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -8005,7 +7993,7 @@
   },
   {
     "docId": "1OWEpCP2AB-",
-    "seq": 668,
+    "seq": 667,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "중국",
@@ -8017,7 +8005,7 @@
   },
   {
     "docId": "1OWEpCP2A47",
-    "seq": 669,
+    "seq": 668,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -8029,7 +8017,7 @@
   },
   {
     "docId": "1OWEpCP2A0i",
-    "seq": 670,
+    "seq": 669,
     "prePost": "사후",
     "type": "해당없음",
     "country": "일본",
@@ -8041,7 +8029,7 @@
   },
   {
     "docId": "1OWEpCP2A05",
-    "seq": 671,
+    "seq": 670,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -8053,7 +8041,7 @@
   },
   {
     "docId": "1OWEpCP29zW",
-    "seq": 672,
+    "seq": 671,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -8065,7 +8053,7 @@
   },
   {
     "docId": "1OSntC_QwSP",
-    "seq": 673,
+    "seq": 672,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "이탈리아",
@@ -8077,7 +8065,7 @@
   },
   {
     "docId": "1OSntC_QwCO",
-    "seq": 674,
+    "seq": 673,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -8089,7 +8077,7 @@
   },
   {
     "docId": "1OSntC_QtyR",
-    "seq": 675,
+    "seq": 674,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "이탈리아",
@@ -8101,7 +8089,7 @@
   },
   {
     "docId": "1OS2oStCukL",
-    "seq": 676,
+    "seq": 675,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "이탈리아",
@@ -8113,7 +8101,7 @@
   },
   {
     "docId": "1OS1FLU0jCo",
-    "seq": 677,
+    "seq": 676,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8125,7 +8113,7 @@
   },
   {
     "docId": "1ORvh9dW4gu",
-    "seq": 678,
+    "seq": 677,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8137,7 +8125,7 @@
   },
   {
     "docId": "1ORvh9dW41f",
-    "seq": 679,
+    "seq": 678,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8149,7 +8137,7 @@
   },
   {
     "docId": "1ORvh9dW37K",
-    "seq": 680,
+    "seq": 679,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -8161,7 +8149,7 @@
   },
   {
     "docId": "1ORfAVWv7Qr",
-    "seq": 681,
+    "seq": 680,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8173,7 +8161,7 @@
   },
   {
     "docId": "1ORektF52ZE",
-    "seq": 682,
+    "seq": 681,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -8185,7 +8173,7 @@
   },
   {
     "docId": "1OReJis_vqm",
-    "seq": 683,
+    "seq": 682,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8197,7 +8185,7 @@
   },
   {
     "docId": "1OReJis_bPk",
-    "seq": 684,
+    "seq": 683,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -8209,7 +8197,7 @@
   },
   {
     "docId": "1ORdxzFh5W7",
-    "seq": 685,
+    "seq": 684,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "일본",
@@ -8221,7 +8209,7 @@
   },
   {
     "docId": "1ORb67MC902",
-    "seq": 686,
+    "seq": 685,
     "prePost": "사전",
     "type": "완제(단일)",
     "country": "미국",
@@ -8233,7 +8221,7 @@
   },
   {
     "docId": "1ORb67MC75Z",
-    "seq": 687,
+    "seq": 686,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8245,7 +8233,7 @@
   },
   {
     "docId": "1ORb67MC3MB",
-    "seq": 688,
+    "seq": 687,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -8257,7 +8245,7 @@
   },
   {
     "docId": "1ORb67MC100",
-    "seq": 689,
+    "seq": 688,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "이탈리아",
@@ -8269,7 +8257,7 @@
   },
   {
     "docId": "1ORaRNM6x_R",
-    "seq": 690,
+    "seq": 689,
     "prePost": "사전",
     "type": "완제(단일)",
     "country": "일본",
@@ -8281,7 +8269,7 @@
   },
   {
     "docId": "1ORaCOY0CYl",
-    "seq": 691,
+    "seq": 690,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "인도",
@@ -8293,7 +8281,7 @@
   },
   {
     "docId": "1ORaCOY09GH",
-    "seq": 692,
+    "seq": 691,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8305,7 +8293,7 @@
   },
   {
     "docId": "1ORURS9GwgI",
-    "seq": 693,
+    "seq": 692,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8317,7 +8305,7 @@
   },
   {
     "docId": "1OR61byp2pw",
-    "seq": 694,
+    "seq": 693,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -8329,7 +8317,7 @@
   },
   {
     "docId": "1OR61byp2gx",
-    "seq": 695,
+    "seq": 694,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -8341,7 +8329,7 @@
   },
   {
     "docId": "1OR61byp2Wz",
-    "seq": 696,
+    "seq": 695,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "일본",
@@ -8353,7 +8341,7 @@
   },
   {
     "docId": "1OR61byp2OX",
-    "seq": 697,
+    "seq": 696,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -8365,7 +8353,7 @@
   },
   {
     "docId": "1OPtbB4FGS-",
-    "seq": 698,
+    "seq": 697,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "일본",
@@ -8377,7 +8365,7 @@
   },
   {
     "docId": "1OOmFiNzrOg",
-    "seq": 699,
+    "seq": 698,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "중국",
@@ -8389,7 +8377,7 @@
   },
   {
     "docId": "1OOmFiNzr1z",
-    "seq": 700,
+    "seq": 699,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "중국",
@@ -8401,7 +8389,7 @@
   },
   {
     "docId": "1OOmFiNzqfw",
-    "seq": 701,
+    "seq": 700,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -8413,7 +8401,7 @@
   },
   {
     "docId": "1OO6g7WHMic",
-    "seq": 702,
+    "seq": 701,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "아일랜드",
@@ -8425,7 +8413,7 @@
   },
   {
     "docId": "1OO6g7WHMae",
-    "seq": 703,
+    "seq": 702,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -8437,7 +8425,7 @@
   },
   {
     "docId": "1OMLha-_xC9",
-    "seq": 704,
+    "seq": 703,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8449,7 +8437,7 @@
   },
   {
     "docId": "1OMBOuNTu3I",
-    "seq": 705,
+    "seq": 704,
     "prePost": "사전",
     "type": "완제(단일)",
     "country": "독일",
@@ -8461,7 +8449,7 @@
   },
   {
     "docId": "1OMBOuNTr32",
-    "seq": 706,
+    "seq": 705,
     "prePost": "사전",
     "type": "원료(단일)",
     "country": "중국",
@@ -8473,7 +8461,7 @@
   },
   {
     "docId": "1OMBOuNTpDF",
-    "seq": 707,
+    "seq": 706,
     "prePost": "사전",
     "type": "완제(단일)",
     "country": "벨기에",
@@ -8485,7 +8473,7 @@
   },
   {
     "docId": "1OLXQ4p939J",
-    "seq": 708,
+    "seq": 707,
     "prePost": "사전",
     "type": "완제(단일)",
     "country": "일본",
@@ -8497,7 +8485,7 @@
   },
   {
     "docId": "1OL3GadwmaH",
-    "seq": 709,
+    "seq": 708,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "네덜란드",
@@ -8509,7 +8497,7 @@
   },
   {
     "docId": "1OKpU3II0O1",
-    "seq": 710,
+    "seq": 709,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "이탈리아",
@@ -8521,7 +8509,7 @@
   },
   {
     "docId": "1OKpU3II00n",
-    "seq": 711,
+    "seq": 710,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "스페인",
@@ -8533,7 +8521,7 @@
   },
   {
     "docId": "1OKmP66JvEX",
-    "seq": 712,
+    "seq": 711,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "아일랜드",
@@ -8545,7 +8533,7 @@
   },
   {
     "docId": "1OKmP66Jv26",
-    "seq": 713,
+    "seq": 712,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "푸에르토리코",
@@ -8557,7 +8545,7 @@
   },
   {
     "docId": "1OJ2hqQvU-X",
-    "seq": 714,
+    "seq": 713,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "스페인",
@@ -8569,7 +8557,7 @@
   },
   {
     "docId": "1OJ2hqQvU_w",
-    "seq": 715,
+    "seq": 714,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -8581,7 +8569,7 @@
   },
   {
     "docId": "1OHpKvYmuXS",
-    "seq": 716,
+    "seq": 715,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "스웨덴",
@@ -8593,7 +8581,7 @@
   },
   {
     "docId": "1OHpKvYmrbQ",
-    "seq": 717,
+    "seq": 716,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -8605,7 +8593,7 @@
   },
   {
     "docId": "1OGnMFiPlgO",
-    "seq": 718,
+    "seq": 717,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "벨기에",
@@ -8617,7 +8605,7 @@
   },
   {
     "docId": "1OGnMFiPjL9",
-    "seq": 719,
+    "seq": 718,
     "prePost": "사후",
     "type": "완제+원료(겸업)",
     "country": "영국",
@@ -8629,7 +8617,7 @@
   },
   {
     "docId": "1OGmfTF1KKd",
-    "seq": 720,
+    "seq": 719,
     "prePost": "사후",
     "type": "완제+원료(겸업)",
     "country": "이탈리아",
@@ -8641,7 +8629,7 @@
   },
   {
     "docId": "1OGmQL0ZwIO",
-    "seq": 721,
+    "seq": 720,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -8653,7 +8641,7 @@
   },
   {
     "docId": "1OGiiutK3Yu",
-    "seq": 722,
+    "seq": 721,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "아일랜드",
@@ -8665,7 +8653,7 @@
   },
   {
     "docId": "1OGiYmAfrnA",
-    "seq": 723,
+    "seq": 722,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "이탈리아",
@@ -8677,7 +8665,7 @@
   },
   {
     "docId": "1OGTO3wIGf-",
-    "seq": 724,
+    "seq": 723,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "영국",
@@ -8689,7 +8677,7 @@
   },
   {
     "docId": "1OGTO3wI0_Q",
-    "seq": 725,
+    "seq": 724,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "스페인",
@@ -8701,7 +8689,7 @@
   },
   {
     "docId": "1OGSwu6Oz5V",
-    "seq": 726,
+    "seq": 725,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "미국",
@@ -8713,7 +8701,7 @@
   },
   {
     "docId": "1OGSwu6OoP0",
-    "seq": 727,
+    "seq": 726,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "벨기에",
