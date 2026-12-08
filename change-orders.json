@@ -12,6 +12,42 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260273&infoClassCode=2"
   },
   {
+    "key": "20260278/2",
+    "infoNo": "20260278",
+    "infoClassCode": "2",
+    "title": "부프로피온 함유 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-12-08",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260278&infoClassCode=2"
+  },
+  {
+    "key": "20260277/2",
+    "infoNo": "20260277",
+    "infoClassCode": "2",
+    "title": "아시클로버 성분 주사제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-12-08",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260277&infoClassCode=2"
+  },
+  {
+    "key": "20260257/4",
+    "infoNo": "20260257",
+    "infoClassCode": "4",
+    "title": "덱사메타손 성분 제제",
+    "type": "안전성 정보",
+    "status": "종결",
+    "reflectDate": "2027-03-04",
+    "stage": "변경명령",
+    "regDate": "2026-12-07",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260257&infoClassCode=4"
+  },
+  {
     "key": "20260258/4",
     "infoNo": "20260258",
     "infoClassCode": "4",
@@ -34,18 +70,6 @@
     "stage": "변경명령",
     "regDate": "2026-12-07",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260256&infoClassCode=4"
-  },
-  {
-    "key": "20260257/4",
-    "infoNo": "20260257",
-    "infoClassCode": "4",
-    "title": "덱사메타손 성분 제제",
-    "type": "안전성 정보",
-    "status": "종결",
-    "reflectDate": "2027-03-04",
-    "stage": "변경명령",
-    "regDate": "2026-12-07",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260257&infoClassCode=4"
   },
   {
     "key": "20260271/2",
@@ -132,18 +156,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260266&infoClassCode=2"
   },
   {
-    "key": "20260210/3",
-    "infoNo": "20260210",
-    "infoClassCode": "3",
-    "title": "클로자핀 성분 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "사전예고",
-    "regDate": "2026-11-26",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260210&infoClassCode=3"
-  },
-  {
     "key": "20260262/2",
     "infoNo": "20260262",
     "infoClassCode": "2",
@@ -154,6 +166,18 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-26",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260262&infoClassCode=2"
+  },
+  {
+    "key": "20260210/3",
+    "infoNo": "20260210",
+    "infoClassCode": "3",
+    "title": "클로자핀 성분 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "사전예고",
+    "regDate": "2026-11-26",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260210&infoClassCode=3"
   },
   {
     "key": "20260192/3",
@@ -180,16 +204,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260243&infoClassCode=4"
   },
   {
-    "key": "20260260/2",
-    "infoNo": "20260260",
-    "infoClassCode": "2",
-    "title": "메트포르민 함유 제제",
+    "key": "20260169/3",
+    "infoNo": "20260169",
+    "infoClassCode": "3",
+    "title": "비타민 E 함유 제제",
     "type": "안전성 정보",
     "status": "진행중",
     "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
+    "stage": "사전예고",
     "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260260&infoClassCode=2"
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260169&infoClassCode=3"
   },
   {
     "key": "20260226/2",
@@ -216,6 +240,18 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260241&infoClassCode=3"
   },
   {
+    "key": "20260260/2",
+    "infoNo": "20260260",
+    "infoClassCode": "2",
+    "title": "메트포르민 함유 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-11-24",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260260&infoClassCode=2"
+  },
+  {
     "key": "20260261/2",
     "infoNo": "20260261",
     "infoClassCode": "2",
@@ -238,18 +274,6 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-24",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260245&infoClassCode=2"
-  },
-  {
-    "key": "20260169/3",
-    "infoNo": "20260169",
-    "infoClassCode": "3",
-    "title": "비타민 E 함유 제제",
-    "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "사전예고",
-    "regDate": "2026-11-24",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260169&infoClassCode=3"
   },
   {
     "key": "20260259/2",
@@ -300,18 +324,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260187&infoClassCode=4"
   },
   {
-    "key": "20260140/4",
-    "infoNo": "20260140",
-    "infoClassCode": "4",
-    "title": "트립토렐린 성분 제제",
-    "type": "안전성 정보",
-    "status": "종결",
-    "reflectDate": "2027-02-18",
-    "stage": "변경명령",
-    "regDate": "2026-11-18",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260140&infoClassCode=4"
-  },
-  {
     "key": "20260175/4",
     "infoNo": "20260175",
     "infoClassCode": "4",
@@ -324,16 +336,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260175&infoClassCode=4"
   },
   {
-    "key": "20260254/2",
-    "infoNo": "20260254",
-    "infoClassCode": "2",
-    "title": "카바지탁셀 성분 제제",
+    "key": "20260140/4",
+    "infoNo": "20260140",
+    "infoClassCode": "4",
+    "title": "트립토렐린 성분 제제",
     "type": "안전성 정보",
-    "status": "진행중",
-    "reflectDate": "",
-    "stage": "변경명령(안) 의견조회",
-    "regDate": "2026-11-17",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260254&infoClassCode=2"
+    "status": "종결",
+    "reflectDate": "2027-02-18",
+    "stage": "변경명령",
+    "regDate": "2026-11-18",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260140&infoClassCode=4"
   },
   {
     "key": "20260253/2",
@@ -348,6 +360,18 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260253&infoClassCode=2"
   },
   {
+    "key": "20260254/2",
+    "infoNo": "20260254",
+    "infoClassCode": "2",
+    "title": "카바지탁셀 성분 제제",
+    "type": "안전성 정보",
+    "status": "진행중",
+    "reflectDate": "",
+    "stage": "변경명령(안) 의견조회",
+    "regDate": "2026-11-17",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260254&infoClassCode=2"
+  },
+  {
     "key": "20260252/2",
     "infoNo": "20260252",
     "infoClassCode": "2",
@@ -358,6 +382,18 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-17",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260252&infoClassCode=2"
+  },
+  {
+    "key": "20260224/4",
+    "infoNo": "20260224",
+    "infoClassCode": "4",
+    "title": "텔미사르탄·암로디핀·클로르탈리돈 복합제",
+    "type": "신약 등의 재심사",
+    "status": "종결",
+    "reflectDate": "2027-02-11",
+    "stage": "변경명령",
+    "regDate": "2026-11-11",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260224&infoClassCode=4"
   },
   {
     "key": "20260214/2",
@@ -382,18 +418,6 @@
     "stage": "변경명령(안) 의견조회",
     "regDate": "2026-11-11",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260208&infoClassCode=2"
-  },
-  {
-    "key": "20260224/4",
-    "infoNo": "20260224",
-    "infoClassCode": "4",
-    "title": "텔미사르탄·암로디핀·클로르탈리돈 복합제",
-    "type": "신약 등의 재심사",
-    "status": "종결",
-    "reflectDate": "2027-02-11",
-    "stage": "변경명령",
-    "regDate": "2026-11-11",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260224&infoClassCode=4"
   },
   {
     "key": "20260213/4",
@@ -504,16 +528,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260209&infoClassCode=4"
   },
   {
-    "key": "20260198/4",
-    "infoNo": "20260198",
+    "key": "20260180/4",
+    "infoNo": "20260180",
     "infoClassCode": "4",
-    "title": "다브라페닙 성분 제제",
+    "title": "돔페리돈 성분 제제",
     "type": "안전성 정보",
     "status": "종결",
-    "reflectDate": "2027-01-20",
+    "reflectDate": "2026-11-20",
     "stage": "변경명령",
     "regDate": "2026-10-20",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260198&infoClassCode=4"
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260180&infoClassCode=4"
   },
   {
     "key": "20260188/4",
@@ -528,16 +552,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260188&infoClassCode=4"
   },
   {
-    "key": "20260180/4",
-    "infoNo": "20260180",
+    "key": "20260198/4",
+    "infoNo": "20260198",
     "infoClassCode": "4",
-    "title": "돔페리돈 성분 제제",
+    "title": "다브라페닙 성분 제제",
     "type": "안전성 정보",
     "status": "종결",
-    "reflectDate": "2026-11-20",
+    "reflectDate": "2027-01-20",
     "stage": "변경명령",
     "regDate": "2026-10-20",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260180&infoClassCode=4"
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260198&infoClassCode=4"
   },
   {
     "key": "20260168/2",
@@ -708,18 +732,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260127&infoClassCode=4"
   },
   {
-    "key": "20260155/4",
-    "infoNo": "20260155",
-    "infoClassCode": "4",
-    "title": "암로디핀·발사르탄·로수바스타틴 복합제",
-    "type": "신약 등의 재심사",
-    "status": "종결",
-    "reflectDate": "2026-12-03",
-    "stage": "변경명령",
-    "regDate": "2026-09-03",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260155&infoClassCode=4"
-  },
-  {
     "key": "20260196/2",
     "infoNo": "20260196",
     "infoClassCode": "2",
@@ -742,6 +754,18 @@
     "stage": "변경명령",
     "regDate": "2026-09-03",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260156&infoClassCode=4"
+  },
+  {
+    "key": "20260155/4",
+    "infoNo": "20260155",
+    "infoClassCode": "4",
+    "title": "암로디핀·발사르탄·로수바스타틴 복합제",
+    "type": "신약 등의 재심사",
+    "status": "종결",
+    "reflectDate": "2026-12-03",
+    "stage": "변경명령",
+    "regDate": "2026-09-03",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260155&infoClassCode=4"
   },
   {
     "key": "20260165/4",
@@ -780,18 +804,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260135&infoClassCode=4"
   },
   {
-    "key": "20260141/4",
-    "infoNo": "20260141",
-    "infoClassCode": "4",
-    "title": "리보시클립 성분 제제",
-    "type": "신약 등의 재심사",
-    "status": "종결",
-    "reflectDate": "2026-11-23",
-    "stage": "변경명령",
-    "regDate": "2026-08-21",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260141&infoClassCode=4"
-  },
-  {
     "key": "20260113/4",
     "infoNo": "20260113",
     "infoClassCode": "4",
@@ -804,16 +816,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260113&infoClassCode=4"
   },
   {
-    "key": "20260134/4",
-    "infoNo": "20260134",
+    "key": "20260141/4",
+    "infoNo": "20260141",
     "infoClassCode": "4",
-    "title": "오피카폰 성분 제제",
+    "title": "리보시클립 성분 제제",
     "type": "신약 등의 재심사",
     "status": "종결",
-    "reflectDate": "2026-11-12",
+    "reflectDate": "2026-11-23",
     "stage": "변경명령",
-    "regDate": "2026-08-18",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260134&infoClassCode=4"
+    "regDate": "2026-08-21",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260141&infoClassCode=4"
   },
   {
     "key": "20260133/4",
@@ -828,16 +840,16 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260133&infoClassCode=4"
   },
   {
-    "key": "20260109/4",
-    "infoNo": "20260109",
+    "key": "20260134/4",
+    "infoNo": "20260134",
     "infoClassCode": "4",
-    "title": "레플루노미드 성분 제제",
-    "type": "안전성 정보",
+    "title": "오피카폰 성분 제제",
+    "type": "신약 등의 재심사",
     "status": "종결",
-    "reflectDate": "2026-09-14",
+    "reflectDate": "2026-11-12",
     "stage": "변경명령",
-    "regDate": "2026-08-13",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260109&infoClassCode=4"
+    "regDate": "2026-08-18",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260134&infoClassCode=4"
   },
   {
     "key": "20260112/4",
@@ -876,6 +888,18 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260143&infoClassCode=4"
   },
   {
+    "key": "20260109/4",
+    "infoNo": "20260109",
+    "infoClassCode": "4",
+    "title": "레플루노미드 성분 제제",
+    "type": "안전성 정보",
+    "status": "종결",
+    "reflectDate": "2026-09-14",
+    "stage": "변경명령",
+    "regDate": "2026-08-13",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260109&infoClassCode=4"
+  },
+  {
     "key": "20260120/4",
     "infoNo": "20260120",
     "infoClassCode": "4",
@@ -900,18 +924,6 @@
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260102&infoClassCode=4"
   },
   {
-    "key": "20260087/4",
-    "infoNo": "20260087",
-    "infoClassCode": "4",
-    "title": "알벤다졸 성분 제제",
-    "type": "안전성 정보",
-    "status": "종결",
-    "reflectDate": "2026-11-04",
-    "stage": "변경명령",
-    "regDate": "2026-08-04",
-    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260087&infoClassCode=4"
-  },
-  {
     "key": "20260125/4",
     "infoNo": "20260125",
     "infoClassCode": "4",
@@ -922,6 +934,18 @@
     "stage": "변경명령",
     "regDate": "2026-08-04",
     "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260125&infoClassCode=4"
+  },
+  {
+    "key": "20260087/4",
+    "infoNo": "20260087",
+    "infoClassCode": "4",
+    "title": "알벤다졸 성분 제제",
+    "type": "안전성 정보",
+    "status": "종결",
+    "reflectDate": "2026-11-04",
+    "stage": "변경명령",
+    "regDate": "2026-08-04",
+    "url": "https://nedrug.mfds.go.kr/CCBAR01F012/getList/getItem?infoNo=20260087&infoClassCode=4"
   },
   {
     "key": "20260111/4",
