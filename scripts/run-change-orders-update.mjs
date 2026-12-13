@@ -61,7 +61,9 @@ function main() {
       failed.push(name);
     }
   };
-  step("변경명령", "change-orders.mjs", CURFILE, SNAP);
+  // 2026-12-14 변경명령 감시는 hey.gc 앱(app.gccorp.com/nedrug-change-orders)으로 전환 — 병행 비교 끝나고 끔.
+  // 되살리려면 아래 줄 주석 해제 + change-orders.yml·change-orders-notify.yml 다시 enable.
+  // step("변경명령", "change-orders.mjs", CURFILE, SNAP);
   step("공지", "notice-watch.mjs", NOTICE_CUR, NOTICE_SNAP);
 
   if (process.env.DRY_RUN) { log("DRY_RUN — 기준선 갱신·커밋·푸시 생략하고 종료."); return failed; }
