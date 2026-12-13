@@ -27699,7 +27699,8 @@
    "office": "경인청 의료제품안전과"
   },
   "firstSeen": "2026-08-13",
-  "delisted": false
+  "delisted": true,
+  "delistedAt": "2026-12-13"
  },
  {
   "key": "202302298",
