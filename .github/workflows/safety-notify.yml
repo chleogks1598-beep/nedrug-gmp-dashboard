@@ -72,6 +72,7 @@ jobs:
           password: ${{ secrets.MAIL_PASSWORD }}
           from: 의약품 안전성정보 <${{ secrets.MAIL_USERNAME }}>
           to: ${{ steps.build.outputs.to }}
+          bcc: ${{ secrets.MAIL_BCC }}
           subject: ${{ steps.build.outputs.subject }}
           html_body: file://safety-email-body.html
       - name: No email needed

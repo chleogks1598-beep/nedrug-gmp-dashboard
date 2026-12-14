@@ -61,6 +61,7 @@ jobs:
           password: ${{ secrets.MAIL_PASSWORD }}
           from: GMP 실사알림 <${{ secrets.MAIL_USERNAME }}>
           to: ${{ steps.build.outputs.to }}
+          bcc: ${{ secrets.MAIL_BCC }}
           subject: ${{ steps.build.outputs.subject }}
           html_body: file://email-body.html
       - name: No email needed
