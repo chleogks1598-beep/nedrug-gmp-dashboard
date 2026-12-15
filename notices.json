@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "key": "m_74/45267",
+   "board": "m_74",
+   "boardName": "식약처 공지사항",
+   "seq": "45267",
+   "title": "정부혁신 국민제안 접수 안내(~12.31)",
+   "date": "2026-12-15",
+   "url": "https://www.mfds.go.kr/brd/m_74/view.do?seq=45267",
+   "kw": [],
+   "firstSeen": "2026-12-15T02:30:41.056Z"
+  },
+  {
    "key": "m_74/45266",
    "board": "m_74",
    "boardName": "식약처 공지사항",
