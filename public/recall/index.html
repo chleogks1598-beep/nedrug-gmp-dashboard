@@ -205,6 +205,31 @@
 </div>
 
 <script>
+// 식약처 정정 이력 — safety-fetch 가 남긴 history(바뀌기 직전 판)를 「이전 → 다음」으로 보여 준다.
+const HIST_FIELDS = {
+  admin: {
+    list: [["entpName", "업체명"], ["itemName", "품목명"], ["dispsName", "처분명"], ["dispsDate", "처분일자"], ["openEndDate", "공개종료"]],
+    detail: [["addr", "소재지"], ["bizType", "업종"], ["permitNo", "허가(신고)번호"], ["violation", "위반내용"], ["disposition", "처분사항"], ["law", "근거법령"], ["items", "위반품목"]],
+  },
+  recall: {
+    list: [["itemName", "제품명"], ["entpName", "업체명"], ["reason", "회수사유"], ["makeNo", "제조번호"], ["recallDate", "회수명령일자"], ["openEndDate", "공개마감"]],
+    detail: [["entpAddr", "업체소재지"], ["reason", "회수사유(상세)"], ["makeNo", "제조번호(상세)"], ["expiry", "사용기한"], ["packUnit", "포장단위"], ["remark", "비고"], ["recallDate", "회수명령일자(상세)"]],
+  },
+};
+const histFmt = v => Array.isArray(v) ? v.map(i => i && (i.name || i.itemName) || "").filter(Boolean).join(", ") : String(v ?? "");
+function histHtml(r, kind) {
+  const h = r.history || [];
+  if (!h.length) return "";
+  const F = HIST_FIELDS[kind], versions = [...h, r];
+  const blocks = h.map((a, i) => {
+    const b = versions[i + 1], ad = a.detail || {}, bd = b.detail || {}, rows = [];
+    F.list.forEach(([k, l]) => { if (k in a && histFmt(a[k]) !== histFmt(b[k])) rows.push([l, histFmt(a[k]), histFmt(b[k])]); });
+    if (a.detail) F.detail.forEach(([k, l]) => { const x = histFmt(ad[k]), y = histFmt(bd[k]); if (x !== y) rows.push([l, x, y]); });
+    return `<div style="margin-top:8px"><b style="font-size:12px">${esc(a.until || "")} 확인 — 정정 ${rows.length}칸</b>` +
+      `<table class="kv">${rows.map(([l, x, y]) => `<tr><th>${esc(l)}</th><td><span style="color:var(--ink-3);text-decoration:line-through">${esc(x || "(빈칸)")}</span><br>→ ${esc(y || "(빈칸)")}</td></tr>`).join("") || '<tr><td colspan="2">표시 칸 외 변경</td></tr>'}</table></div>`;
+  });
+  return `<div class="gonenote" style="border-left-color:var(--warn)"><b>식약처 수정 이력</b> — 식약처가 공개 내용을 고쳤습니다. 이전 공개 내용을 지우지 않고 보존합니다.${blocks.join("")}</div>`;
+}
 const DATA_URL = "../recall-data.json";
 const ITEM_URL = k => `https://nedrug.mfds.go.kr/pbp/CCBAI01/getItem?limit=10&searchYn=true&page=1&targetItemSeq=${encodeURIComponent(k)}`;
 const DRUG_URL = s => `https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=${encodeURIComponent(s)}`;
@@ -347,10 +372,11 @@ function render() {
     const gone = r.delisted
       ? `<span class="badge gone">공개종료</span>`
       : "";
+    const fix = r.history ? ` <span class="badge warn" title="식약처가 공개 내용을 정정함">정정</span>` : "";
     const vol = isVoluntary(r) ? `<span class="badge ok">영업자회수</span>` : "";
     return `<tr class="main" data-i="${i}">
       <td class="num"><span class="chev">▶</span> ${esc(r.recallDate || "")}</td>
-      <td class="prod">${hl(prodName(r))} ${gone}<div class="ent">${hl(r.entpName || "")}</div></td>
+      <td class="prod">${hl(prodName(r))} ${gone}${fix}<div class="ent">${hl(r.entpName || "")}</div></td>
       <td class="rsn"><span class="badge cat">${esc(catOf(r))}</span> ${vol}<br>${hl(r.reason || "")}</td>
       <td class="mk" title="${esc(lots.join(", "))}">${hl(lots[0] || "")}${lots.length > 1 ? ` 외 ${lots.length - 1}` : ""}</td>
       <td class="num">${esc(r.openEndDate || "")}</td>
@@ -366,6 +392,7 @@ function render() {
         <tr><th>담당자</th><td>${hl(d.manager || "—")}</td></tr>
         <tr><th>공개기간</th><td>${esc(r.recallDate || "")} ~ ${esc(r.openEndDate || "")}${r.firstSeen ? ` <span style="color:var(--ink-3)">· 수집 ${esc(r.firstSeen)}</span>` : ""}</td></tr>
       </table>
+      ${histHtml(r, "recall")}
       ${r.delisted ? `<div class="gonenote">식약처 공개기간이 끝나 현재 원문 목록에는 없는 자료입니다(${esc(r.delistedAt || "")} 확인). 이 대시보드가 보존한 내용입니다.</div>` : ""}
       <div class="links">
         <a class="dl" href="${ITEM_URL(r.key)}" target="_blank" rel="noopener">식약처 원문 상세 ↗</a>

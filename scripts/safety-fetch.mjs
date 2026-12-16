@@ -38,10 +38,30 @@ const listSig = (src, r) =>
     ? [r.entpName, r.reason, r.makeNo, r.recallDate, r.openEndDate].join("|")
     : [r.entpName, r.itemName, r.dispsName, r.dispsDate, r.openEndDate].join("|");
 
-async function getDetail(src, key) {
+// 식약처가 이미 공개한 건을 고치는 경우(처분내용 정정 등)를 잡으려고, 매 회차 이미 받은 상세 중
+// 가장 오래 전에 확인한 건부터 RECHECK 건씩 다시 받아 비교한다(행정처분 ~500건 → 약 하루 반에 한 바퀴).
+const RECHECK = Number(process.env.RECHECK ?? 30);
+
+// 바뀌기 직전 판을 history 에 남긴다 — 정정·삭제돼도 이전 공개 내용은 지우지 않는다.
+const LIST_FIELDS = {
+  recall: ["itemName", "entpName", "reason", "makeNo", "recallDate", "openEndDate"],
+  admin: ["entpName", "itemName", "dispsName", "dispsDate", "openEndDate"],
+};
+const snapshot = (src, p, stamp) => ({
+  until: stamp,
+  ...Object.fromEntries(LIST_FIELDS[src.id].map(k => [k, p[k]])),
+  ...(p.detail && !p.detail.unavailable ? { detail: p.detail } : {}),
+});
+const usable = d => d && !d.unavailable;
+// 비교에서 뺄 칸: 회수폐기 「담당자」는 식약처가 이름·전화를 마스킹 형식으로 바꾸면서 거의 전 건이 달라졌다
+// (2026-12-16 전수 재확인 982건 중 916건) — 내용 정정이 아니므로 수정 이력으로 치지 않는다.
+const cmpDetail = d => JSON.stringify({ ...d, manager: undefined, office: undefined });
+
+async function getDetail(src, key, force = false) {
   const dir = path.join(CACHE, src.id);
   const file = path.join(dir, `${key}.json`);
-  if (!NO_CACHE && fs.existsSync(file)) {
+  // force: 목록 정정·주기 재확인 — 캐시에 남은 옛 상세를 읽으면 정정분을 영영 못 잡는다.
+  if (!NO_CACHE && !force && fs.existsSync(file)) {
     try { return JSON.parse(fs.readFileSync(file, "utf8")); } catch { /* 캐시 깨짐 → 다시 받는다 */ }
   }
   const html = await fetchRetry(itemUrl(src, key));
@@ -113,33 +133,68 @@ async function run(src) {
     const p = prevByKey.get(r.key);
     return !p || !p.detail || p.detail.unavailable || p.listSig !== listSig(src, r);
   });
-  console.log(`${src.id}: TOTAL=${list.length} KNOWN=${prev.length} FETCH_DETAIL=${need.length} COSMETIC=${cosKeys.size}`);
+  const needKeys = new Set(need.map(r => r.key));
+  // 주기 재확인 대상: 목록은 그대로인 건 중 마지막 확인이 가장 오래된 순.
+  const recheck = list
+    .filter(r => !needKeys.has(r.key) && usable(prevByKey.get(r.key)?.detail))
+    .sort((a, b) => {
+      const ca = prevByKey.get(a.key).checkedAt || "", cb = prevByKey.get(b.key).checkedAt || "";
+      return ca.localeCompare(cb) || String(a.key).localeCompare(String(b.key));
+    })
+    .slice(0, RECHECK);
+  console.log(`${src.id}: TOTAL=${list.length} KNOWN=${prev.length} FETCH_DETAIL=${need.length} RECHECK=${recheck.length} COSMETIC=${cosKeys.size}`);
 
-  const { failed } = await pool(need, async r => { r.detail = await getDetail(src, r.key); });
+  const { failed } = await pool(need, async r => {
+    const p = prevByKey.get(r.key);
+    r.detail = await getDetail(src, r.key, Boolean(p && p.listSig !== listSig(src, r)));
+    r.checked = true;
+  });
   if (failed) {
     // 이번 회차 통째로 포기. 이미 받은 건은 캐시에 남아 다음 회차에서 이어받는다.
     console.error(`${src.id}: DETAIL_FETCH_FAILED — ${failed.message} (이번 회차 반영 안 함)`);
     return /DETAIL_TABLE_NOT_FOUND/.test(failed.message) ? STRUCT : 1;
   }
+  // 재확인은 실패해도 회차를 막지 않는다(그 건은 옛 상세 유지, 다음 회차에 다시 앞순서로 옴).
+  let recheckFail = 0;
+  await pool(recheck, async r => {
+    try {
+      const d = await getDetail(src, r.key, true);
+      if (usable(d)) { r.detail = d; r.checked = true; }
+    } catch { recheckFail++; }
+  });
 
   const stamp = today();
   const nowKeys = new Set(list.map(r => r.key));
   const merged = [];
   let added = 0, changed = 0;
 
+  let detailEdited = 0;
   for (const r of list) {
     const p = prevByKey.get(r.key);
+    const { checked, ...row } = r;
     const rec = {
-      ...r,
+      ...row,
       listSig: listSig(src, r),
       cosmetic: cosKeys.has(r.key),
-      detail: r.detail || p?.detail,
+      // 새로 받은 상세가 '제공 안 함'이면 예전에 받아 둔 상세를 버리지 않는다.
+      detail: usable(r.detail) ? r.detail : usable(p?.detail) ? p.detail : r.detail || p?.detail,
       firstSeen: p?.firstSeen || stamp,
       delisted: false,
     };
+    if (p?.history) rec.history = p.history;
+    const checkedAt = checked ? stamp : p?.checkedAt;
+    if (checkedAt) rec.checkedAt = checkedAt;
     if (!p) added++;
-    else if (p.listSig !== rec.listSig) { rec.updatedAt = stamp; changed++; }
-    else if (p.updatedAt) rec.updatedAt = p.updatedAt;
+    else {
+      const listEdited = p.listSig !== rec.listSig;
+      const detailChanged = usable(p.detail) && usable(rec.detail) &&
+        cmpDetail(p.detail) !== cmpDetail(rec.detail);
+      if (listEdited || detailChanged) {
+        rec.history = [...(p.history || []), snapshot(src, p, stamp)];
+        rec.updatedAt = stamp;
+        if (listEdited) changed++; else detailEdited++;
+      } else if (p.updatedAt) rec.updatedAt = p.updatedAt;
+    }
     merged.push(rec);
   }
   // 목록에서 내려간 건 — 지우지 않는다.
@@ -153,7 +208,7 @@ async function run(src) {
   merged.sort((a, b) => String(b[src.dateField] || "").localeCompare(String(a[src.dateField] || "")) || String(b.key).localeCompare(String(a.key)));
   fs.writeFileSync(dataPath, JSON.stringify(merged, null, 1) + "\n");
   const noDetail = merged.filter(r => !r.detail || r.detail.unavailable).length;
-  console.log(`${src.id}: WROTE=${merged.length} NEW=${added} CHANGED=${changed} DELISTED_TOTAL=${merged.filter(r => r.delisted).length} (이번 회차 신규 미공개 ${delisted}) NO_DETAIL=${noDetail}`);
+  console.log(`${src.id}: WROTE=${merged.length} NEW=${added} CHANGED=${changed} DETAIL_EDITED=${detailEdited} RECHECK_FAIL=${recheckFail} DELISTED_TOTAL=${merged.filter(r => r.delisted).length} (이번 회차 신규 미공개 ${delisted}) NO_DETAIL=${noDetail}`);
   return 0;
 }
 
