@@ -8,9 +8,12 @@
 | `/` | 의약품등 GMP 실사 결과공개 | [CCBBD03](https://nedrug.mfds.go.kr/pbp/CCBBD03) |
 | `/recall/` | 의약품 회수·폐기 | [CCBAI01](https://nedrug.mfds.go.kr/pbp/CCBAI01) |
 | `/admin/` | 의약품 행정처분정보 | [CCBAO01](https://nedrug.mfds.go.kr/pbp/CCBAO01) |
+| `/cert/` | 의약품 GMP 적합판정서 발급현황 | [CCBBD01](https://nedrug.mfds.go.kr/pbp/CCBBD01) |
 
 GMP 실사건은 **지적(보완)사항**을 원본 PDF에서 추출해 표로 정리하고, 원본 문서로 바로 연결합니다.
 회수·폐기와 행정처분은 목록/상세가 HTML 표로 제공되므로 규칙 기반으로 전량 파싱합니다.
+GMP 적합판정서는 목록 한 장(6열)이 전부라 `scripts/cert-fetch.mjs` 가 전량을 받아 `업체명|공장소재지|구분` 키로
+병합합니다(유효기한·제형 변경=갱신, 목록 제외=보존). 회수·행정처분 갱신(`run-safety-update.mjs`, `safety-fetch.yml`)에 독립 단계로 붙어 있습니다.
 
 ## 구성
 
