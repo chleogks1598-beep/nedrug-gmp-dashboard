@@ -12,7 +12,7 @@ import { syncPull } from "./git-sync.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const LOG = path.join(ROOT, "local-update.log");
-const DATA = ["public/recall-data.json", "public/admin-data.json"];
+const DATA = ["public/recall-data.json", "public/admin-data.json", "public/cert-data.json"];
 
 const stamp = () => new Date().toISOString().replace("T", " ").slice(0, 19);
 function log(msg) {
@@ -33,13 +33,25 @@ function main() {
   });
   out.split("\n").filter(Boolean).forEach(l => log(l.trim()));
 
+  // GMP 적합판정서 발급현황(CCBBD01) — 실패해도 회수·행정처분 반영은 그대로 진행한다.
+  try {
+    const c = execFileSync(process.execPath, [path.join(ROOT, "scripts", "cert-fetch.mjs")], {
+      cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"],
+    });
+    c.split("\n").filter(Boolean).forEach(l => log(l.trim()));
+  } catch (e) {
+    const hint = e.status === 2 ? "[구조변경 의심 — cert-fetch 파서 점검 필요] " : "";
+    log(`WARN cert ${hint}${((e.stderr || "").toString().trim() || e.message).split("\n").slice(-2).join(" / ")}`);
+    try { git(["checkout", "--", "public/cert-data.json"]); } catch { /* 아직 추적 전이면 무시 */ }
+  }
+
   if (process.env.DRY_RUN) { log("DRY_RUN — 커밋·푸시 생략하고 종료."); return; }
 
   git(["add", ...DATA]);
   if (!git(["diff", "--cached", "--name-only"])) { log("변화 없음 — 커밋 생략."); return; }
 
   git(["-c", "user.name=nedrug-bot", "-c", "user.email=bot@users.noreply.github.com",
-       "commit", "-q", "-m", "safety: 회수·폐기/행정처분 데이터 갱신"]);
+       "commit", "-q", "-m", "safety: 회수·폐기/행정처분/GMP적합판정서 데이터 갱신"]);
   for (let i = 1; i <= 5; i++) {
     try {
       syncPull(git, log, ROOT);

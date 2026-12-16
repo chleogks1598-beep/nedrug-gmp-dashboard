@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>의약품 GMP 적합판정서 발급현황</title>
+<style>
+  :root{
+    --bg:#f6f8fa; --surface:#ffffff; --surface-2:#f0f3f6; --border:#e2e8f0;
+    --ink:#1a2733; --ink-2:#4a5966; --ink-3:#78889a;
+    --accent:#1367d6; --accent-soft:#e7f0fc;
+    --bar:#1c6fd0; --bar-soft:#dbe7f5;
+    --ok:#0f8a5f; --ok-soft:#e2f4ec; --warn:#c2410c; --warn-soft:#fdece2;
+    --danger:#c02638; --danger-soft:#fdeaec;
+    --shadow:0 1px 2px rgba(16,32,48,.06),0 2px 8px rgba(16,32,48,.05);
+    --radius:12px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0e141b; --surface:#161e27; --surface-2:#1c2733; --border:#2a3846;
+      --ink:#e6edf3; --ink-2:#a9b8c6; --ink-3:#748291;
+      --accent:#4c9aff; --accent-soft:#16273c; --bar:#4c9aff; --bar-soft:#22384f;
+      --ok:#3fce97; --ok-soft:#12291f; --warn:#f0894f; --warn-soft:#2c1a10;
+      --danger:#ff7b8a; --danger-soft:#33161b;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 2px 10px rgba(0,0,0,.25);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0e141b; --surface:#161e27; --surface-2:#1c2733; --border:#2a3846;
+    --ink:#e6edf3; --ink-2:#a9b8c6; --ink-3:#748291;
+    --accent:#4c9aff; --accent-soft:#16273c; --bar:#4c9aff; --bar-soft:#22384f;
+    --ok:#3fce97; --ok-soft:#12291f; --warn:#f0894f; --warn-soft:#2c1a10;
+    --danger:#ff7b8a; --danger-soft:#33161b;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 2px 10px rgba(0,0,0,.25);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--bg);color:var(--ink);
+    font-family:"Malgun Gothic","맑은 고딕",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:20px 18px 64px}
+  header.top{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 20px;margin:8px 0 18px}
+  header.top h1{font-size:22px;margin:0;letter-spacing:-.3px;font-weight:800}
+  header.top .sub{color:var(--ink-2);font-size:13px;margin-top:4px}
+  header.top .sub a{color:var(--accent);text-decoration:none}
+  header.top .sub a:hover{text-decoration:underline}
+  .spacer{flex:1}
+  .theme-btn{background:var(--surface);border:1px solid var(--border);color:var(--ink-2);
+    border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+  .theme-btn:hover{border-color:var(--accent)}
+  nav.site{display:flex;gap:4px;background:var(--surface-2);border-radius:9px;padding:3px;margin-bottom:20px;flex-wrap:wrap}
+  nav.site a{color:var(--ink-2);text-decoration:none;padding:7px 14px;border-radius:7px;font-size:13px;font-weight:600}
+  nav.site a:hover{color:var(--accent)}
+  nav.site a.cur{background:var(--surface);color:var(--accent);box-shadow:var(--shadow)}
+
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+  .tile{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:16px 18px;box-shadow:var(--shadow)}
+  .tile .k{font-size:12px;color:var(--ink-3);font-weight:600;letter-spacing:.2px}
+  .tile .v{font-size:30px;font-weight:800;letter-spacing:-1px;margin-top:6px;font-variant-numeric:tabular-nums}
+  .tile .v.warn{color:var(--warn)} .tile .v.ok{color:var(--ok)} .tile .v.danger{color:var(--danger)}
+  .tile .u{font-size:12px;color:var(--ink-3);margin-left:4px;font-weight:600}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:22px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:16px 18px;box-shadow:var(--shadow)}
+  .card h2{font-size:14px;margin:0 0 14px;font-weight:700}
+  .card h2 .muted{color:var(--ink-3);font-weight:500;font-size:12px}
+
+  .bars{display:flex;flex-direction:column;gap:9px}
+  .barrow{display:grid;grid-template-columns:124px 1fr 46px;align-items:center;gap:10px;font-size:12.5px}
+  .barrow .lbl{color:var(--ink-2);text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .barrow .track{background:var(--surface-2);border-radius:5px;height:16px;overflow:hidden}
+  .barrow .fill{display:block;background:var(--bar);height:100%;border-radius:5px;min-width:2px;transition:width .3s}
+  .barrow .val{color:var(--ink-2);text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+  .barrow.clk{cursor:pointer;border-radius:5px}
+  .barrow.clk:hover{background:var(--surface-2)}
+  .barrow.clk:hover .lbl{color:var(--accent)}
+  .barrow.sel .fill{background:var(--warn)}
+  .barrow.sel .lbl{color:var(--warn);font-weight:700}
+
+  .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+  .filters input,.filters select{background:var(--surface);border:1px solid var(--border);color:var(--ink);
+    border-radius:8px;padding:9px 11px;font-size:13px;font-family:inherit}
+  .filters input{flex:1;min-width:220px}
+  .filters input:focus,.filters select:focus{outline:none;border-color:var(--accent)}
+  .filters .count{color:var(--ink-3);font-size:12.5px;margin-left:auto;font-weight:600}
+
+  .tablewrap{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow)}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  thead th{background:var(--surface-2);color:var(--ink-2);text-align:left;font-weight:700;
+    padding:11px 12px;font-size:12px;position:sticky;top:0;cursor:pointer;white-space:nowrap;border-bottom:1px solid var(--border)}
+  thead th:hover{color:var(--accent)}
+  thead th .arw{opacity:.5;font-size:10px}
+  tbody tr.main{border-bottom:1px solid var(--border);cursor:pointer}
+  tbody tr.main:hover{background:var(--surface-2)}
+  tbody td{padding:10px 12px;vertical-align:top}
+  td.num{font-variant-numeric:tabular-nums;color:var(--ink-3);white-space:nowrap}
+  td.ent{font-weight:600;max-width:260px}
+  td.ent .addr{font-weight:400;color:var(--ink-3);font-size:11.5px;margin-top:2px;
+    display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  td.itm{color:var(--ink-2);max-width:220px;font-size:12.5px}
+  td.dsp{max-width:360px;color:var(--ink-2)}
+  .badge{display:inline-block;padding:2px 9px;border-radius:20px;font-size:11.5px;font-weight:700;white-space:nowrap}
+  .badge.ok{background:var(--ok-soft);color:var(--ok)}
+  .badge.warn{background:var(--warn-soft);color:var(--warn)}
+  .badge.danger{background:var(--danger-soft);color:var(--danger)}
+  .badge.gone{background:var(--surface-2);color:var(--ink-3);border:1px dashed var(--border)}
+  .badge.cat{background:var(--accent-soft);color:var(--accent)}
+  .chev{color:var(--ink-3);transition:transform .15s;display:inline-block}
+  tr.main.open .chev{transform:rotate(90deg)}
+  tr.detail td{background:var(--surface-2);padding:0}
+  tr.detail .inner{padding:6px 14px 16px}
+  .kv{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+  .kv th{background:transparent;color:var(--ink-3);text-align:left;font-weight:700;padding:7px 8px;
+    border-bottom:1px solid var(--border);position:static;cursor:default;font-size:11.5px;white-space:nowrap;width:96px;vertical-align:top}
+  .kv td{padding:7px 8px;border-bottom:1px solid var(--border);vertical-align:top;white-space:pre-wrap}
+  .itmtable{width:100%;border-collapse:collapse;font-size:12px;margin-top:10px;background:var(--surface);border-radius:8px;overflow:hidden}
+  .itmtable th{background:var(--surface-2);color:var(--ink-3);text-align:left;font-weight:700;padding:6px 8px;
+    position:static;cursor:default;font-size:11px;white-space:nowrap;width:auto}
+  .itmtable td{padding:6px 8px;border-bottom:1px solid var(--border);white-space:normal}
+  .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .dl{display:inline-flex;align-items:center;gap:5px;color:var(--accent);text-decoration:none;
+    font-size:12px;font-weight:600;border:1px solid var(--border);border-radius:7px;padding:5px 10px}
+  .dl:hover{border-color:var(--accent);background:var(--accent-soft)}
+  .gonenote{color:var(--ink-3);font-size:12px;margin-top:10px;padding:8px 10px;
+    background:var(--surface);border-left:3px solid var(--ink-3);border-radius:4px}
+  .none{color:var(--ink-3);font-style:italic;padding:22px 12px;text-align:center}
+  footer{margin-top:26px;color:var(--ink-3);font-size:12px;text-align:center;line-height:1.7}
+  .pager{display:flex;justify-content:center;gap:6px;margin-top:16px;flex-wrap:wrap}
+  .pager button{background:var(--surface);border:1px solid var(--border);color:var(--ink-2);
+    border-radius:7px;padding:7px 12px;font-size:13px;cursor:pointer;min-width:38px;font-family:inherit}
+  .pager button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+  .pager button:disabled{opacity:.4;cursor:default}
+  .pager button.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+  mark.hl{background:#ffdf7e;color:#3a2a00;border-radius:3px;padding:0 1px;font-weight:700}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) mark.hl{background:#8a6400;color:#ffeeb8} }
+  :root[data-theme="dark"] mark.hl{background:#8a6400;color:#ffeeb8}
+  @media (max-width:900px){ .tiles{grid-template-columns:repeat(2,1fr)} .grid2{grid-template-columns:1fr} }
+  @media (max-width:560px){ td.itm,td.ent .addr{display:none} .barrow{grid-template-columns:84px 1fr 40px} }
+  /* GMP 적합판정서 전용 */
+  .chips{display:flex;flex-wrap:wrap;gap:4px}
+  .chip{display:inline-block;background:var(--surface-2);color:var(--ink-2);border-radius:6px;padding:1px 7px;font-size:11.5px;white-space:nowrap}
+  .chip b{color:var(--ink);font-weight:700}
+  td.kind{white-space:nowrap}
+  td.frm{max-width:420px}
+  td.chg{white-space:nowrap;font-size:12px;color:var(--ink-3)}
+  .dday{display:block;font-size:11px;margin-top:2px}
+  .dday.soon{color:var(--danger);font-weight:700}
+  .dday.mid{color:var(--warn);font-weight:700}
+  .formlist{margin:0;padding-left:18px}
+  .formlist li{margin:2px 0}
+  .hist{font-size:12px;color:var(--ink-2)}
+  .note{color:var(--ink-3);font-size:12px;margin:-8px 0 18px}
+  #chartGroup .barrow{grid-template-columns:200px 1fr 46px}
+  @media (max-width:560px){ #chartGroup .barrow{grid-template-columns:110px 1fr 40px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>의약품 GMP 적합판정서 발급현황</h1>
+      <div class="sub">
+        출처: <a href="https://nedrug.mfds.go.kr/pbp/CCBBD01" target="_blank" rel="noopener">의약품안전나라 · 의약품 GMP 적합판정서 발급현황</a>
+        · 최종 갱신 <b id="updated">—</b>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <button class="theme-btn" id="themeBtn">◐ 테마</button>
+  </header>
+
+  <nav class="site">
+    <a href="../">GMP 실사결과</a>
+    <a href="./" class="cur">GMP 적합판정서</a>
+    <a href="../recall/">회수·폐기</a>
+    <a href="../admin/">행정처분</a>
+  </nav>
+
+  <section class="tiles" id="tiles"></section>
+  <p class="note" id="baselineNote"></p>
+
+  <section class="grid2">
+    <div class="card">
+      <h2>제제군별 <span class="muted">(상위 12 · 제조소당 1회 · 막대를 누르면 필터)</span></h2>
+      <div class="bars" id="chartGroup"></div>
+    </div>
+    <div class="card">
+      <h2>제형·제조방법별 <span class="muted">(상위 12 · 막대를 누르면 필터)</span></h2>
+      <div class="bars" id="chartForm"></div>
+    </div>
+    <div class="card">
+      <h2>유효기한 만료 시기 <span class="muted">(반기별 · 막대를 누르면 필터)</span></h2>
+      <div class="bars" id="chartExp"></div>
+    </div>
+    <div class="card">
+      <h2>제조소 소재지 <span class="muted">(시·도 · 막대를 누르면 필터)</span></h2>
+      <div class="bars" id="chartRegion"></div>
+    </div>
+  </section>
+
+  <section class="filters">
+    <input id="q" type="search" placeholder="업체명 · 공장소재지 · 제형군/제조방법 검색">
+    <select id="fKind"><option value="">완제/원료 전체</option><option>완제의약품</option><option>원료의약품</option></select>
+    <select id="fGroup"><option value="">제제군 전체</option></select>
+    <select id="fForm"><option value="">제형 전체</option></select>
+    <select id="fExp"><option value="">만료시기 전체</option></select>
+    <select id="fRegion"><option value="">시·도 전체</option></select>
+    <select id="fState">
+      <option value="">상태 전체</option>
+      <option value="open">현재 목록에 있음</option>
+      <option value="soon">6개월 내 만료</option>
+      <option value="new">신규·갱신 (수집 이후)</option>
+      <option value="gone">목록에서 내려감(보존본)</option>
+    </select>
+    <span class="count" id="count"></span>
+  </section>
+
+  <div class="tablewrap">
+    <table>
+      <thead><tr>
+        <th data-k="validTermDate">유효기한<span class="arw"></span></th>
+        <th data-k="entpName">업체명 · 공장소재지<span class="arw"></span></th>
+        <th data-k="kind">구분<span class="arw"></span></th>
+        <th data-k="forms">제형군 / 제조방법<span class="arw"></span></th>
+        <th data-k="chg">변동<span class="arw"></span></th>
+      </tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </div>
+  <div class="pager" id="pager"></div>
+
+  <footer>
+    식약처 의약품안전나라 공개데이터를 자동 수집·정리한 <b>참고용</b> 자료입니다. 정확한 내용은 원문을 확인하세요.<br>
+    유효기한이 바뀌면 <b>갱신</b>, 목록에서 내려간 제조소는 <b>삭제하지 않고 보존</b>합니다(만료·취소 추적용).
+  </footer>
+</div>
+
+<script>
+const DATA_URL = "../cert-data.json";
+const SRC_URL = n => `https://nedrug.mfds.go.kr/pbp/CCBBD01/getList?page=1&limit=10&searchYn=true&cobCode=&entpName=${encodeURIComponent(n)}`;
+const PER = 50;
+
+// 「제형군/제조방법」 문자열 → [{group, form, detail, raw}]
+//  예) "비무균-일반제제-내용고형제(정제, 캡슐제), 무균-일반제제(방사성의약품)-주사제(주사제)"
+//      "생물-백신-(배양, 정제, 바이러스불활화, 원액 제조)"
+// 괄호 안 쉼표·하이픈은 구분자가 아니다 → 깊이 0 에서만 자른다.
+function splitTop(s, sep) {
+  const out = []; let d = 0, cur = "";
+  for (const ch of s) {
+    if (ch === "(") d++; else if (ch === ")") d = Math.max(0, d - 1);
+    if (ch === sep && d === 0) { out.push(cur.trim()); cur = ""; } else cur += ch;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+function parseForms(s) {
+  return splitTop(s || "", ",").map(raw => {
+    const seg = splitTop(raw, "-");
+    const group = seg.slice(0, 2).filter(Boolean).join("-") || "(미분류)"; // 원문에 제제군이 빈 행 있음("--(의료용 고압가스)")
+    const rest = seg.slice(2).join("-");
+    const m = rest.match(/^([^(]*)(?:\((.*)\))?$/);
+    const form = (m && m[1].trim()) || (group === "(미분류)" ? (m && m[2]) || "(미기재)" : rest ? "원료 제조공정" : "(미기재)");
+    return { group, form, detail: m && m[2] ? m[2] : "", raw };
+  });
+}
+const regionOf = r => (r.factoryAddr || "").split(" ")[0] || "(미상)";
+const halfOf = r => { const d = r.validTermDate || ""; return d ? `${d.slice(0, 4)} ${+d.slice(5, 7) <= 6 ? "상" : "하"}반기` : ""; };
+const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+const daysLeft = d => Math.round((new Date(d) - new Date(TODAY)) / 864e5);
+
+let ALL = [], VIEW = [], META = {}, page = 1, sortK = "validTermDate", sortDir = -1;
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function hl(s) {
+  const t = esc(s);
+  const q = document.getElementById("q").value.trim();
+  if (!q) return t;
+  try { return t.replace(new RegExp(escRe(esc(q)), "gi"), m => `<mark class="hl">${m}</mark>`); }
+  catch { return t; }
+}
+
+const themeBtn = document.getElementById("themeBtn");
+const saved = localStorage.getItem("theme");
+if (saved) document.documentElement.dataset.theme = saved;
+themeBtn.onclick = () => {
+  const cur = document.documentElement.dataset.theme;
+  const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+  const next = cur === "dark" ? "light" : cur === "light" ? "dark" : dark ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  localStorage.setItem("theme", next);
+};
+
+// 수집 이후의 변동(첫 수집일=기준선에 잡힌 건은 신규로 치지 않는다)
+const isNew = r => r.firstSeen && r.firstSeen > (META.baseline || "");
+const chgDate = r => (r.delisted ? r.delistedAt : r.updatedAt || (isNew(r) ? r.firstSeen : "")) || "";
+const isSoon = r => !r.delisted && daysLeft(r.validTermDate) <= 183;
+
+function tiles() {
+  const open = ALL.filter(r => !r.delisted);
+  const fin = open.filter(r => r.kind === "완제의약품").length;
+  const ent = new Set(open.map(r => r.entpName)).size;
+  const soon = open.filter(isSoon).length;
+  const m30 = new Date(Date.now() - 30 * 864e5 + 9 * 3600e3).toISOString().slice(0, 10);
+  const recent = ALL.filter(r => chgDate(r) >= m30 && chgDate(r) > (META.baseline || "")).length;
+  const t = [
+    ["적합판정서 (현재 목록)", open.length, "건", "", `완제 ${fin} · 원료 ${open.length - fin}`],
+    ["업체 수", ent, "곳", "", ""],
+    ["6개월 내 만료", soon, "건", "warn", "유효기한 기준"],
+    ["최근 30일 신규·갱신·제외", recent, "건", "ok", ""],
+  ];
+  document.getElementById("tiles").innerHTML = t.map(([k, v, u, c, s]) =>
+    `<div class="tile"><div class="k">${k}</div><div class="v ${c}">${v.toLocaleString()}<span class="u">${u}</span></div>${s ? `<div class="k" style="margin-top:4px;font-weight:500">${s}</div>` : ""}</div>`).join("");
+  document.getElementById("baselineNote").textContent = META.baseline
+    ? `※ ${META.baseline} 첫 수집분을 기준선으로 삼아, 그 뒤 새로 올라오거나(신규) 유효기한·제형이 바뀌거나(갱신) 목록에서 내려간 건을 「변동」에 표시합니다.`
+    : "";
+}
+
+function bars(el, rows, opts = {}) {
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  el.innerHTML = rows.map(([lbl, n]) =>
+    `<div class="barrow ${opts.clk ? "clk" : ""} ${opts.sel === lbl ? "sel" : ""}" data-lbl="${esc(lbl)}">
+      <span class="lbl" title="${esc(lbl)}">${esc(lbl)}</span>
+      <span class="track"><span class="fill" style="width:${(n / max * 100).toFixed(1)}%"></span></span>
+      <span class="val">${n.toLocaleString()}</span>
+    </div>`).join("");
+  if (opts.clk) el.querySelectorAll(".barrow").forEach(b => b.onclick = () => opts.clk(b.dataset.lbl));
+}
+const toggle = id => lbl => { const f = document.getElementById(id); f.value = f.value === lbl ? "" : lbl; apply(); };
+
+// 막대 그래프는 현재 목록(내려간 건 제외) 기준 — 제제군·제형은 제조소당 1회만 센다.
+function counts(fn) {
+  const m = new Map();
+  ALL.filter(r => !r.delisted).forEach(r => new Set([].concat(fn(r))).forEach(k => k && m.set(k, (m.get(k) || 0) + 1)));
+  return m;
+}
+function charts() {
+  bars(document.getElementById("chartGroup"), [...counts(r => r._f.map(f => f.group))].sort((a, b) => b[1] - a[1]).slice(0, 12),
+    { sel: document.getElementById("fGroup").value, clk: toggle("fGroup") });
+  bars(document.getElementById("chartForm"), [...counts(r => r._f.map(f => f.form))].sort((a, b) => b[1] - a[1]).slice(0, 12),
+    { sel: document.getElementById("fForm").value, clk: toggle("fForm") });
+  bars(document.getElementById("chartExp"), [...counts(halfOf)].sort((a, b) => a[0].localeCompare(b[0])),
+    { sel: document.getElementById("fExp").value, clk: toggle("fExp") });
+  bars(document.getElementById("chartRegion"), [...counts(regionOf)].sort((a, b) => b[1] - a[1]),
+    { sel: document.getElementById("fRegion").value, clk: toggle("fRegion") });
+}
+
+function fillSelects() {
+  const opt = (id, label, vals) => document.getElementById(id).innerHTML =
+    `<option value="">${label}</option>` + vals.map(v => `<option>${esc(v)}</option>`).join("");
+  const uniq = fn => [...new Set(ALL.flatMap(r => [].concat(fn(r))).filter(Boolean))];
+  opt("fGroup", "제제군 전체", uniq(r => r._f.map(f => f.group)).sort());
+  opt("fForm", "제형 전체", uniq(r => r._f.map(f => f.form)).sort());
+  opt("fExp", "만료시기 전체", uniq(halfOf).sort());
+  opt("fRegion", "시·도 전체", uniq(regionOf).sort());
+}
+
+function apply() {
+  const v = id => document.getElementById(id).value;
+  const q = v("q").trim().toLowerCase();
+  const [fk, fg, ff, fe, fr, fs] = ["fKind", "fGroup", "fForm", "fExp", "fRegion", "fState"].map(v);
+  VIEW = ALL.filter(r => {
+    if (fk && r.kind !== fk) return false;
+    if (fg && !r._f.some(f => f.group === fg)) return false;
+    if (ff && !r._f.some(f => f.form === ff)) return false;
+    if (fe && halfOf(r) !== fe) return false;
+    if (fr && regionOf(r) !== fr) return false;
+    if (fs === "open" && r.delisted) return false;
+    if (fs === "gone" && !r.delisted) return false;
+    if (fs === "soon" && !isSoon(r)) return false;
+    if (fs === "new" && !(chgDate(r) && chgDate(r) > (META.baseline || "") && !r.delisted)) return false;
+    if (!q) return true;
+    return [r.entpName, r.factoryAddr, r.kind, r.forms].join(" ").toLowerCase().includes(q);
+  });
+  const val = r => (sortK === "chg" ? chgDate(r) : r[sortK]) ?? "";
+  VIEW.sort((a, b) => String(val(a)).localeCompare(String(val(b)), "ko") * sortDir || a.entpName.localeCompare(b.entpName, "ko"));
+  page = 1;
+  charts();
+  render();
+}
+
+function chgCell(r) {
+  if (r.delisted) return `<span class="badge gone">목록 제외</span><br>${esc(r.delistedAt || "")}`;
+  if (r.updatedAt) return `<span class="badge warn">갱신</span><br>${esc(r.updatedAt)}`;
+  if (isNew(r)) return `<span class="badge ok">신규</span><br>${esc(r.firstSeen)}`;
+  return "—";
+}
+function ddayCell(r) {
+  const n = daysLeft(r.validTermDate);
+  const cls = n < 0 ? "soon" : n <= 183 ? "soon" : n <= 365 ? "mid" : "";
+  const txt = n < 0 ? `만료 ${-n}일 경과` : `D-${n.toLocaleString()}`;
+  return `${esc(r.validTermDate)}<span class="dday ${cls}">${txt}</span>`;
+}
+
+function render() {
+  const total = VIEW.length;
+  const pages = Math.max(1, Math.ceil(total / PER));
+  page = Math.min(page, pages);
+  const rows = VIEW.slice((page - 1) * PER, page * PER);
+  document.getElementById("count").textContent = `${total.toLocaleString()}건 / 전체 ${ALL.length.toLocaleString()}건`;
+
+  document.getElementById("tb").innerHTML = rows.length ? rows.map((r, i) => {
+    const hist = r.history || [];
+    return `<tr class="main" data-i="${i}">
+      <td class="num"><span class="chev">▶</span> ${ddayCell(r)}</td>
+      <td class="ent">${hl(r.entpName)}<div class="addr">${hl(r.factoryAddr)}</div></td>
+      <td class="kind"><span class="badge ${r.kind === "원료의약품" ? "cat" : "ok"}">${esc(r.kind.replace("의약품", ""))}</span></td>
+      <td class="frm"><div class="chips">${r._f.map(f => `<span class="chip" title="${esc(f.raw)}"><b>${hl(f.form)}</b> · ${hl(f.group)}</span>`).join("")}</div></td>
+      <td class="chg">${chgCell(r)}</td>
+    </tr>
+    <tr class="detail" id="d${i}" hidden><td colspan="5"><div class="inner">
+      <table class="kv">
+        <tr><th>업체명</th><td>${hl(r.entpName)}</td></tr>
+        <tr><th>공장소재지</th><td>${hl(r.factoryAddr)}</td></tr>
+        <tr><th>구분</th><td>${esc(r.kind)}</td></tr>
+        <tr><th>제형군/제조방법</th><td style="white-space:normal"><ul class="formlist">${r._f.map(f => `<li>${hl(f.raw)}</li>`).join("")}</ul></td></tr>
+        <tr><th>유효기한</th><td>${esc(r.validTermDate)}</td></tr>
+        <tr><th>수집</th><td>최초 확인 ${esc(r.firstSeen || "")}${r.updatedAt ? ` · 갱신 확인 ${esc(r.updatedAt)}` : ""}</td></tr>
+        ${hist.length ? `<tr><th>이전 내용</th><td class="hist" style="white-space:normal">${hist.map(h =>
+          `~${esc(h.until)} 확인분: 유효기한 ${esc(h.validTermDate)}${h.forms !== r.forms ? `<br>제형군 ${esc(h.forms)}` : ""}`).join("<br>")}</td></tr>` : ""}
+      </table>
+      ${r.delisted ? `<div class="gonenote">식약처 발급현황 목록에서 내려간 제조소입니다(${esc(r.delistedAt || "")} 확인) — 만료·취소·재발급(제형 변경 등) 가능성이 있으니 원문을 확인하세요.</div>` : ""}
+      <div class="links"><a class="dl" href="${SRC_URL(r.entpName)}" target="_blank" rel="noopener">식약처 원문 (업체명 검색) ↗</a></div>
+    </div></td></tr>`;
+  }).join("") : `<tr><td colspan="5" class="none">조건에 맞는 적합판정서가 없습니다.</td></tr>`;
+
+  document.querySelectorAll("tr.main").forEach(tr => tr.onclick = e => {
+    if (e.target.tagName === "A") return;
+    const d = document.getElementById("d" + tr.dataset.i);
+    d.hidden = !d.hidden; tr.classList.toggle("open", !d.hidden);
+  });
+
+  const pg = document.getElementById("pager");
+  if (pages <= 1) { pg.innerHTML = ""; return; }
+  const nums = [];
+  for (let p = 1; p <= pages; p++) if (p <= 2 || p > pages - 2 || Math.abs(p - page) <= 2) nums.push(p);
+  let html = `<button ${page === 1 ? "disabled" : ""} data-p="${page - 1}">‹</button>`;
+  let last = 0;
+  nums.forEach(p => { if (p - last > 1) html += `<button disabled>…</button>`; html += `<button class="${p === page ? "cur" : ""}" data-p="${p}">${p}</button>`; last = p; });
+  html += `<button ${page === pages ? "disabled" : ""} data-p="${page + 1}">›</button>`;
+  pg.innerHTML = html;
+  pg.querySelectorAll("button[data-p]").forEach(b => b.onclick = () => { page = +b.dataset.p; render(); window.scrollTo({ top: document.querySelector(".tablewrap").offsetTop - 20, behavior: "smooth" }); });
+}
+
+document.querySelectorAll("thead th").forEach(th => th.onclick = () => {
+  const k = th.dataset.k;
+  if (sortK === k) sortDir *= -1; else { sortK = k; sortDir = k === "chg" ? -1 : 1; }
+  document.querySelectorAll("thead th .arw").forEach(a => a.textContent = "");
+  th.querySelector(".arw").textContent = sortDir > 0 ? " ▲" : " ▼";
+  apply();
+});
+["q", "fKind", "fGroup", "fForm", "fExp", "fRegion", "fState"].forEach(id => {
+  document.getElementById(id).addEventListener(id === "q" ? "input" : "change", apply);
+});
+
+fetch(DATA_URL, { cache: "no-store" }).then(r => r.json()).then(js => {
+  META = Array.isArray(js) ? {} : js;
+  ALL = (Array.isArray(js) ? js : js.items || []).map(r => ({ ...r, _f: parseForms(r.forms) }));
+  document.getElementById("updated").textContent = `${META.checkedAt || ""} · 현재 목록 ${(META.openCount ?? ALL.length).toLocaleString()}건`;
+  tiles(); fillSelects(); apply();
+}).catch(e => {
+  document.getElementById("tb").innerHTML = `<tr><td colspan="5" class="none">데이터를 불러오지 못했습니다 — ${esc(e.message)}</td></tr>`;
+});
+</script>
+</body>
+</html>
