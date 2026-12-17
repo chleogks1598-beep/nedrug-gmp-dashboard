@@ -7,7 +7,9 @@
 // 결과: ./cert-cancel-email-body.html + stdout "CANCEL_SEND=true|false" (+ Actions output cancel_send/cancel_subject/cancel_to)
 // 수신자: 식약처 규제정보 모니터링 메일 수신자 전원 = recipients.json(GMP 실사) ∪ recipients-safety.json(회수·행정처분)
 //         (+ 워크플로우에서 MAIL_BCC 숨은참조)
-// ※ 취소 판정식은 public/cert/index.html 의 cancelInfo 와 같다 — 고치면 둘 다.
+// ※ 취소 판정식·공장 연결 규칙은 public/cert/index.html, hey.gc static/app.js(cert*) 와 같다 — 고치면 전부.
+// ★ 공장 단위로 잇는다: 한 업체에 공장이 여럿이다(동방에프티엘 1공장 제약공단4길 78 = 합성 취소 / 3공장 74 = 무관).
+//   처분서 소재지 ↔ 적합판정서 공장소재지를 「시·군 + 도로명 + 건물번호」로 맞춘다.
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
@@ -22,13 +24,21 @@ const readJson = p => { try { return p && fs.existsSync(p) ? JSON.parse(fs.readF
 const rows = js => Array.isArray(js) ? js : js.items || [];
 
 export const normEnt = s => String(s || "").replace(/\(주\)|㈜|주식회사|\(유\)|유한회사|\(재\)|재단법인|\s/g, "");
+export function factKey(addr) {
+  const s = String(addr || "");
+  const m = [...s.matchAll(/([가-힣A-Za-z0-9·]+(?:로|길))\s*(\d+(?:-\d+)?)/g)];
+  if (!m.length) return "";
+  const city = (s.match(/([가-힣]+[시군])(?=\s)/) || [])[1] || "";
+  const last = m[m.length - 1];
+  return `${city} ${last[1]} ${last[2]}`;
+}
 export function cancelInfo(a) {
   const t = `${a.dispsName || ""} ${a.detail?.disposition || ""}`.replace(/\s+/g, " ");
   if (/취소\s*(?:처분)?\s*(?:에|을|를)?\s*갈음/.test(t)) return null;
   const m = t.match(/적합판정\s*(?:\(([^)]*)\))?\s*[’'"」』]?\s*(?:을|를)?\s*취소/);
   if (!m) return null;
   const eff = (t.match(/(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})\.?\s*(?:\)|자로)/) || []).slice(1);
-  return { form: (m[1] || "").trim(), eff: eff.length ? `${eff[0]}-${eff[1].padStart(2, "0")}-${eff[2].padStart(2, "0")}` : "" };
+  return { form: (m[1] || "").trim(), eff: eff.length ? `${eff[0]}-${eff[1].padStart(2, "0")}-${eff[2].padStart(2, "0")}` : "", fk: factKey(a.detail?.addr) };
 }
 
 function emitOutput(obj) {
@@ -66,21 +76,32 @@ if (isMain) {
     process.exit(1);
   }
 
-  // 지금 적합판정서 목록에 그 업체·제형이 남아 있는지(재판정 여부 판단용)
-  const certs = rows(readJson(path.join(ROOT, "public", "cert-data.json"))).filter(r => !r.delisted);
+  // 지금 적합판정서 목록에서 그 공장이 어떤 상태인지(공장 단위)
+  const certAll = rows(readJson(path.join(ROOT, "public", "cert-data.json")));
+  const sameEnt = (r, c) => normEnt(r.entpName) === normEnt(c.entpName);
+  const sameFac = (r, c) => sameEnt(r, c) && !!c.fk && factKey(r.factoryAddr) === c.fk;
+  const statusOf = c => {
+    if (!c.fk) return "처분서에 소재지가 없어 공장을 특정할 수 없음";
+    const fac = certAll.filter(r => sameFac(r, c)), open = fac.filter(r => !r.delisted);
+    const others = certAll.filter(r => !r.delisted && sameEnt(r, c) && !sameFac(r, c)).length;
+    const tail = others ? ` · 같은 업체 다른 공장 ${others}건은 취소 대상 아님` : "";
+    if (open.length) {
+      if (c.form && open.some(r => (r.forms || "").includes(c.form)))
+        return `취소된 제형(${c.form})이 이 공장 목록에 아직 있음 — 식약처 반영 전이거나 재판정 여부 확인 필요${tail}`;
+      return `이 공장 목록에서 ${c.form || "해당 판정"} 빠짐 · 남은 판정 ${open.length}건${tail}`;
+    }
+    if (fac.length) return `이 공장은 적합판정서 목록에서 내려감${tail}`;
+    return `처분 소재지 공장이 적합판정서 목록에 없음${tail}`;
+  };
   const cell = "padding:10px 12px;border-bottom:1px solid #eee;vertical-align:top;font-size:13px";
   const body = hits.map(c => {
     const d = c.detail || {};
-    const mine = certs.filter(r => normEnt(r.entpName) === normEnt(c.entpName));
-    const same = c.form ? mine.filter(r => (r.forms || "").includes(c.form)) : [];
-    const now = !mine.length ? "현재 적합판정서 목록에 이 업체 없음"
-      : same.length ? `같은 제형(${c.form}) 제조소가 아직 목록에 있음 ${same.length}건 — 반영 지연 또는 재판정 여부 확인 필요`
-      : `이 업체의 다른 제형 ${mine.length}건은 목록에 있음`;
+    const now = statusOf(c);
     return `<tr>
       <td style="${cell};white-space:nowrap;color:#666">${esc(c.dispsDate)}</td>
       <td style="${cell}">
         <div style="font-weight:700;font-size:14px">${esc(c.entpName)} — 적합판정${c.form ? `(${esc(c.form)})` : ""} 취소${c.eff ? ` <span style="font-weight:400;color:#666">(${esc(c.eff)}자)</span>` : ""}</div>
-        <div style="color:#888;font-size:12px;margin:2px 0 6px">${esc(d.bizType || "")}${d.addr ? " · " + esc(d.addr) : ""}</div>
+        <div style="color:#888;font-size:12px;margin:2px 0 6px">${esc(d.bizType || "")} · 공장 ${esc(d.addr || "(소재지 없음)")}</div>
         <div>처분: ${esc(c.dispsName)}</div>
         ${d.violation ? `<div style="color:#c2410c;font-size:12.5px;margin-top:5px">위반: ${esc(d.violation).replace(/\n/g, "<br>")}</div>` : ""}
         ${d.law ? `<div style="color:#888;font-size:12px;margin-top:5px">근거: ${esc(d.law).replace(/\n/g, " ")}</div>` : ""}

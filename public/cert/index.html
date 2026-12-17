@@ -222,7 +222,7 @@
       <option value="soon">6개월 내 만료</option>
       <option value="new">신규·갱신 (수집 이후)</option>
       <option value="gone">목록에서 내려감(보존본)</option>
-      <option value="cancel">적합판정 취소 이력 업체</option>
+      <option value="cancel">적합판정 취소 처분 공장</option>
     </select>
     <span class="count" id="count"></span>
   </section>
@@ -308,25 +308,53 @@ const isNew = r => r.firstSeen && r.firstSeen > (META.baseline || "");
 const chgDate = r => (r.delisted ? r.delistedAt : r.updatedAt || (isNew(r) ? r.firstSeen : "")) || "";
 const isSoon = r => !r.delisted && daysLeft(r.validTermDate) <= 183;
 
-// ── 적합판정 취소 이력: 행정처분 데이터(../admin-data.json)에서 「적합판정(…) 취소」 처분을 찾아 업체명으로 잇는다.
-// 적합판정서 목록에는 사유 칸이 없어 취소가 「목록 제외」로만 보이고, 재판정받으면 아예 흔적이 없다(예: 동방에프티엘 합성).
+// ── 적합판정 취소 이력: 행정처분 데이터(../admin-data.json)에서 「적합판정(…) 취소」 처분을 찾아 **공장 단위**로 잇는다.
+// 적합판정서 목록에는 사유 칸이 없어 취소가 「목록 제외」로만 보이고, 재판정받으면 아예 흔적이 없다.
 // 처분명만 본다(위반내용에 「적합판정 취소 제도 시행 이후…」 같은 문구가 섞여 있음). 「취소에 갈음하여 과징금」은 취소가 아니다.
-// ※ 같은 판정식이 scripts/build-cert-cancel-email.mjs 에도 있다 — 고치면 둘 다.
+// ★ 업체명만으로 이으면 안 된다: 한 업체에 공장이 여럿이다(예: 동방에프티엘 1공장 제약공단4길 78 = 합성 취소,
+//   3공장 제약공단4길 74 = 취소 대상 아님). 처분서 소재지 ↔ 적합판정서 공장소재지를 「시·군 + 도로명 + 건물번호」로 맞춘다
+//   (구 이름 「만세구」 유무 같은 표기 차이를 흡수).
+// ※ 같은 규칙이 scripts/build-cert-cancel-email.mjs, hey.gc static/app.js(cert*) 에도 있다 — 고치면 전부.
 const ADMIN_URL = "../admin-data.json";
 const ADMIN_ITEM = k => `https://nedrug.mfds.go.kr/pbp/CCBAO01/getItem?limit=10&searchYn=true&page=1&dispsApplySeq=${encodeURIComponent(k)}`;
 const normEnt = s => String(s || "").replace(/\(주\)|㈜|주식회사|\(유\)|유한회사|\(재\)|재단법인|\s/g, "");
+function factKey(addr) {
+  const s = String(addr || "");
+  const m = [...s.matchAll(/([가-힣A-Za-z0-9·]+(?:로|길))\s*(\d+(?:-\d+)?)/g)];
+  if (!m.length) return "";
+  const city = (s.match(/([가-힣]+[시군])(?=\s)/) || [])[1] || "";
+  const last = m[m.length - 1];
+  return `${city} ${last[1]} ${last[2]}`;
+}
 function cancelInfo(a) {
   const t = `${a.dispsName || ""} ${a.detail?.disposition || ""}`.replace(/\s+/g, " ");
   if (/취소\s*(?:처분)?\s*(?:에|을|를)?\s*갈음/.test(t)) return null;
   const m = t.match(/적합판정\s*(?:\(([^)]*)\))?\s*[’'"」』]?\s*(?:을|를)?\s*취소/);
   if (!m) return null;
   const eff = (t.match(/(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})\.?\s*(?:\)|자로)/) || []).slice(1);
-  return { form: (m[1] || "").trim(), eff: eff.length ? `${eff[0]}-${eff[1].padStart(2, "0")}-${eff[2].padStart(2, "0")}` : "" };
+  return { form: (m[1] || "").trim(), eff: eff.length ? `${eff[0]}-${eff[1].padStart(2, "0")}-${eff[2].padStart(2, "0")}` : "", fk: factKey(a.detail?.addr) };
 }
-let CANCELS = [], CANCEL_BY = new Map();
-const cancelsOf = r => CANCEL_BY.get(normEnt(r.entpName)) || [];
-// 그 제조소의 제형군 문자열에 취소된 제형(합성·내용고형제 등)이 들어 있으면 「해당 제형」
+let CANCELS = [];
+const sameEnt = (r, c) => normEnt(r.entpName) === normEnt(c.entpName);
+const sameFactory = (r, c) => sameEnt(r, c) && !!c.fk && factKey(r.factoryAddr) === c.fk;
+const cancelsOf = r => CANCELS.filter(c => sameFactory(r, c));                       // 이 공장에 대한 취소 처분
+const otherCancelsOf = r => CANCELS.filter(c => sameEnt(r, c) && !sameFactory(r, c)); // 같은 업체 다른 공장의 처분
+// 이 행의 제형군에 취소된 제형(합성·내용고형제 등)이 들어 있으면 true
 const formHit = (r, c) => !!c.form && (r.forms || "").includes(c.form);
+// 처분 1건의 현재 상태(적합판정서 목록 기준) → [배지 클래스, 문구]
+function cancelStatus(c) {
+  if (!c.fk) return ["gone", "처분서에 소재지가 없어 공장을 특정할 수 없음"];
+  const fac = ALL.filter(r => sameFactory(r, c)), open = fac.filter(r => !r.delisted);
+  const others = ALL.filter(r => !r.delisted && sameEnt(r, c) && !sameFactory(r, c)).length;
+  const tail = others ? ` · 같은 업체 다른 공장 ${others}건은 취소 대상 아님` : "";
+  if (open.length) {
+    if (c.form && open.some(r => formHit(r, c)))
+      return ["warn", `취소된 제형(${c.form})이 이 공장 목록에 아직 있음 — 재판정·반영 지연 확인${tail}`];
+    return ["cat", `이 공장 목록에서 ${c.form || "해당 판정"} 빠짐 · 남은 판정 ${open.length}건${tail}`];
+  }
+  if (fac.length) return ["gone", `이 공장은 적합판정서 목록에서 내려감${tail}`];
+  return ["gone", `처분 소재지 공장이 적합판정서 목록에 없음${tail}`];
+}
 
 function tiles() {
   const open = ALL.filter(r => !r.delisted);
@@ -342,12 +370,12 @@ function tiles() {
     ["최근 30일 신규·갱신·제외", recent, "건", "ok", ""],
   ];
   if (CANCELS.length) {
-    const ents = new Set(CANCELS.map(c => normEnt(c.entpName)));
-    const inList = [...ents].filter(e => open.some(r => normEnt(r.entpName) === e)).length;
-    t.push(["적합판정 취소 이력", ents.size, "곳", "danger", `행정처분 기준 · 현재 목록에 있는 곳 ${inList}`]);
+    const facs = new Map(CANCELS.map(c => [`${normEnt(c.entpName)}|${c.fk}`, c]));
+    const inList = [...facs.values()].filter(c => open.some(r => sameFactory(r, c))).length;
+    t.push(["적합판정 취소 공장", facs.size, "곳", "danger", `행정처분 기준 · 지금 목록에 남은 공장 ${inList}`]);
   }
   document.getElementById("tiles").innerHTML = t.map(([k, v, u, c, s]) =>
-    `<div class="tile${c === "danger" ? " clk" : ""}"${c === "danger" ? ` id="cancelTile" title="누르면 취소 이력 업체만 보기"` : ""}><div class="k">${k}</div><div class="v ${c}">${v.toLocaleString()}<span class="u">${u}</span></div>${s ? `<div class="k" style="margin-top:4px;font-weight:500">${s}</div>` : ""}</div>`).join("");
+    `<div class="tile${c === "danger" ? " clk" : ""}"${c === "danger" ? ` id="cancelTile" title="누르면 취소 처분을 받은 공장만 보기"` : ""}><div class="k">${k}</div><div class="v ${c}">${v.toLocaleString()}<span class="u">${u}</span></div>${s ? `<div class="k" style="margin-top:4px;font-weight:500">${s}</div>` : ""}</div>`).join("");
   document.getElementById("baselineNote").textContent = META.baseline
     ? `※ ${META.baseline} 첫 수집분을 기준선으로 삼아, 그 뒤 새로 올라오거나(신규) 유효기한·제형이 바뀌거나(갱신) 목록에서 내려간 건을 「변동」에 표시합니다.`
     : "";
@@ -364,14 +392,12 @@ function cancelCard() {
   el.hidden = false;
   el.innerHTML = `<h2>GMP 적합판정 취소 처분 <span class="muted">(행정처분정보에서 자동 추출 · ${rows.length}건)</span></h2>
     <table>${rows.map(c => {
-      const cur = ALL.filter(r => !r.delisted && normEnt(r.entpName) === normEnt(c.entpName));
-      const hit = cur.filter(r => formHit(r, c));
-      const now = !cur.length ? `<span class="badge gone">현재 적합판정서 목록에 없음</span>`
-        : hit.length ? `<span class="badge warn">같은 제형 현재 목록에 있음(${hit.length}) — 재판정 여부 확인</span>`
-        : `<span class="badge cat">다른 제형 ${cur.length}건 목록에 있음</span>`;
+      const [cls, txt] = cancelStatus(c);
+      const now = `<span class="badge ${cls}" style="white-space:normal">${esc(txt)}</span>`;
       return `<tr>
         <td style="white-space:nowrap">${esc(c.dispsDate)}</td>
         <td><b>${esc(c.entpName)}</b> · 적합판정${c.form ? `(${esc(c.form)})` : ""} 취소${c.eff ? ` <span class="muted">(${esc(c.eff)}자)</span>` : ""}
+          <div class="why">공장: ${esc(c.detail?.addr || "(소재지 없음)")}</div>
           <div class="why">${esc((c.detail?.violation || "").replace(/\s+/g, " ").slice(0, 160))}</div></td>
         <td>${now}</td>
         <td style="white-space:nowrap"><a href="${ADMIN_ITEM(c.key)}" target="_blank" rel="noopener">원문 ↗</a></td>
@@ -445,7 +471,7 @@ function apply() {
 
 function chgCell(r) {
   const cs = cancelsOf(r);
-  const cx = cs.length ? `<span class="badge danger" title="이 업체는 GMP 적합판정 취소 처분 이력이 있음">취소 이력</span><br>` : "";
+  const cx = cs.length ? `<span class="badge danger" title="이 공장은 GMP 적합판정 취소 처분 이력이 있음">취소 이력</span><br>` : "";
   return cx + chgCellBase(r);
 }
 function chgCellBase(r) {
@@ -489,10 +515,11 @@ function render() {
           `~${esc(h.until)} 확인분: 유효기한 ${esc(h.validTermDate)}${h.forms !== r.forms ? `<br>제형군 ${esc(h.forms)}` : ""}`).join("<br>")}</td></tr>` : ""}
       </table>
       ${cancelsOf(r).map(c => `<div class="cancelbox"><b>GMP 적합판정 취소 처분</b> — ${esc(c.dispsDate)} 처분${c.eff ? ` · ${esc(c.eff)}자 취소` : ""} ·
-        적합판정${c.form ? `(${esc(c.form)})` : ""} ${c.form ? (formHit(r, c) ? "<b>· 이 제조소 제형에 해당</b>" : "· 이 행의 제형과는 다름(같은 업체)") : ""}
+        이 공장의 적합판정${c.form ? `(${esc(c.form)})` : ""} 취소 ${c.form ? (formHit(r, c) ? "<b>· 취소된 제형이 이 행에 아직 있음 — 재판정·반영 지연 확인</b>" : `· 이 행(${esc(r._f.map(f => f.form).join(", "))})은 취소 대상 아님`) : ""}
         <div style="margin-top:4px">처분: ${esc(c.dispsName)}</div>
         ${c.detail?.violation ? `<div style="margin-top:2px;color:var(--ink-2)">위반: ${esc(c.detail.violation)}</div>` : ""}
         <div style="margin-top:4px"><a href="${ADMIN_ITEM(c.key)}" target="_blank" rel="noopener">행정처분 원문 ↗</a> · <a href="../admin/">행정처분 탭</a></div></div>`).join("")}
+      ${otherCancelsOf(r).map(c => `<div class="hist" style="margin-top:8px">참고: 같은 업체의 다른 공장(${esc(c.detail?.addr || "소재지 미상")})이 ${esc(c.dispsDate)} 적합판정${c.form ? `(${esc(c.form)})` : ""} 취소 처분을 받음 — 이 공장은 취소 대상 아님. <a href="${ADMIN_ITEM(c.key)}" target="_blank" rel="noopener">원문 ↗</a></div>`).join("")}
       ${r.delisted ? `<div class="gonenote">식약처 발급현황 목록에서 내려간 제조소입니다(${esc(r.delistedAt || "")} 확인) — 만료·취소·재발급(제형 변경 등) 가능성이 있으니 원문을 확인하세요.</div>` : ""}
       <div class="links"><a class="dl" href="${SRC_URL(r.entpName)}" target="_blank" rel="noopener">식약처 원문 (업체명 검색) ↗</a></div>
     </div></td></tr>`;
@@ -533,8 +560,6 @@ fetch(DATA_URL, { cache: "no-store" }).then(r => r.json()).then(async js => {
   const adm = await adminP;
   CANCELS = (Array.isArray(adm) ? adm : adm.items || [])
     .filter(a => !a.cosmetic).map(a => { const ci = cancelInfo(a); return ci && { ...a, ...ci }; }).filter(Boolean);
-  CANCEL_BY = new Map();
-  CANCELS.forEach(c => { const k = normEnt(c.entpName); CANCEL_BY.set(k, [...(CANCEL_BY.get(k) || []), c]); });
   META = Array.isArray(js) ? {} : js;
   ALL = (Array.isArray(js) ? js : js.items || []).map(r => ({ ...r, _f: parseForms(r.forms) }));
   document.getElementById("updated").textContent = `${META.checkedAt || ""} · 현재 목록 ${(META.openCount ?? ALL.length).toLocaleString()}건`;
