@@ -1,5 +1,16 @@
 {
-  "docs": {},
+  "docs": {
+    "1QAXzca6_BU": {
+      "firstSeen": "2026-12-23T17:06:37.251Z",
+      "site": "금오가스(주)",
+      "regDate": "2026-12-23"
+    },
+    "1QAVyxNrk5_": {
+      "firstSeen": "2026-12-23T17:06:37.251Z",
+      "site": "(주)셀비온",
+      "regDate": "2026-12-23"
+    }
+  },
   "lastWarnAt": "2026-09-27T22:54:11.040Z",
-  "lastFetchOkAt": "2026-12-22T21:18:17.985Z"
+  "lastFetchOkAt": "2026-12-23T17:06:37.251Z"
 }
