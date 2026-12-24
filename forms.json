@@ -3992,5 +3992,61 @@
   "sterile": "무균",
   "cls": "",
   "clsCount": null
+ },
+ "1QAbxdfNxPD": {
+  "forms": [
+   "비무균-일반제제(의료용 고압가스)-가스제(의료용 고압가스)"
+  ],
+  "sterile": "비무균",
+  "cls": "",
+  "clsCount": null
+ },
+ "1QAbRjHVQyK": {
+  "forms": [
+   "무균-일반제제-경피흡수제"
+  ],
+  "sterile": "무균",
+  "cls": "",
+  "clsCount": null
+ },
+ "1QAbRjHVP2e": {
+  "forms": [
+   "비무균-일반제제-합성"
+  ],
+  "sterile": "비무균",
+  "cls": "",
+  "clsCount": null
+ },
+ "1QAbRjHVO26": {
+  "forms": [
+   "무균-일반제제-주사제"
+  ],
+  "sterile": "무균",
+  "cls": "",
+  "clsCount": null
+ },
+ "1QAbRjHVMF_": {
+  "forms": [
+   "비무균-일반제제-합성"
+  ],
+  "sterile": "비무균",
+  "cls": "",
+  "clsCount": null
+ },
+ "1QAbRjHVKla": {
+  "forms": [
+   "비무균-일반제제-합성"
+  ],
+  "sterile": "비무균",
+  "cls": "",
+  "clsCount": null
+ },
+ "1QAbRjHVJCk": {
+  "forms": [
+   "비무균-일반제제-발효"
+  ],
+  "sterile": "비무균",
+  "cls": "",
+  "clsCount": null
  }
 }

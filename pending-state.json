@@ -9,8 +9,43 @@
       "firstSeen": "2026-12-23T17:06:37.251Z",
       "site": "(주)셀비온",
       "regDate": "2026-12-23"
+    },
+    "1QAbxdfNxPD": {
+      "firstSeen": "2026-12-24T05:32:03.067Z",
+      "site": "(주)대일가스",
+      "regDate": "2026-12-24"
+    },
+    "1QAbRjHVQyK": {
+      "firstSeen": "2026-12-24T05:32:03.067Z",
+      "site": "LTS Lohmann Therapie-Systeme AG",
+      "regDate": "2026-12-24"
+    },
+    "1QAbRjHVP2e": {
+      "firstSeen": "2026-12-24T05:32:03.067Z",
+      "site": "Dishman Carbogen Amcis Limited",
+      "regDate": "2026-12-24"
+    },
+    "1QAbRjHVO26": {
+      "firstSeen": "2026-12-24T05:32:03.067Z",
+      "site": "Adragos Pharma Maf S.A.S.",
+      "regDate": "2026-12-24"
+    },
+    "1QAbRjHVMF_": {
+      "firstSeen": "2026-12-24T05:32:03.067Z",
+      "site": "Delta Synthetic Co., Ltd.",
+      "regDate": "2026-12-24"
+    },
+    "1QAbRjHVKla": {
+      "firstSeen": "2026-12-24T05:32:03.067Z",
+      "site": "Megafine Pharma (P) Ltd.",
+      "regDate": "2026-12-24"
+    },
+    "1QAbRjHVJCk": {
+      "firstSeen": "2026-12-24T05:32:03.067Z",
+      "site": "Xellia Pharmaceuticals ApS",
+      "regDate": "2026-12-24"
     }
   },
   "lastWarnAt": "2026-09-27T22:54:11.040Z",
-  "lastFetchOkAt": "2026-12-23T17:06:37.251Z"
+  "lastFetchOkAt": "2026-12-24T05:32:03.067Z"
 }
