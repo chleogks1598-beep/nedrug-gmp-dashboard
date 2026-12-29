@@ -44,8 +44,18 @@
       "firstSeen": "2026-12-24T05:32:03.067Z",
       "site": "Xellia Pharmaceuticals ApS",
       "regDate": "2026-12-24"
+    },
+    "1QAzYo83-Cb": {
+      "firstSeen": "2026-12-29T00:36:03.420Z",
+      "site": "(주)한국신약",
+      "regDate": "2026-12-29"
+    },
+    "1QAzYo83-Bi": {
+      "firstSeen": "2026-12-29T00:36:03.420Z",
+      "site": "(주)휴온스바이오파마",
+      "regDate": "2026-12-29"
     }
   },
   "lastWarnAt": "2026-12-28T15:58:00.793Z",
-  "lastFetchOkAt": "2026-12-28T15:58:00.793Z"
+  "lastFetchOkAt": "2026-12-29T00:36:03.420Z"
 }
