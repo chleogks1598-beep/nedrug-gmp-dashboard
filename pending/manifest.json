@@ -1,7 +1,29 @@
 [
   {
-    "docId": "1QAzYo83-Cb",
+    "docId": "1QA-Ce77jC-",
     "seq": 1,
+    "prePost": "사후",
+    "type": "완제(단일)",
+    "country": "일본",
+    "site": "Shionogi Pharma. Co. Ltd. (Settsu Plant)",
+    "address": "2-5-1, Mishima, Settsu, Osaka 566-0022, Japan",
+    "inspStart": "2026-06-16",
+    "inspEnd": "2026-06-18",
+    "regDate": "2026-12-29",
+    "file": null,
+    "downUrl": "https://nedrug.mfds.go.kr/cmn/edms/down/1QA-Ce77jC-",
+    "ext": "pdf",
+    "hasText": true,
+    "forms": [
+      "비무균-일반제제-내용고형제"
+    ],
+    "sterile": "비무균",
+    "cls": "",
+    "clsCount": null
+  },
+  {
+    "docId": "1QAzYo83-Cb",
+    "seq": 2,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -24,7 +46,7 @@
   },
   {
     "docId": "1QAzYo83-Bi",
-    "seq": 2,
+    "seq": 3,
     "prePost": "사후",
     "type": "완제+원료(겸업)",
     "country": "대한민국",
@@ -47,7 +69,7 @@
   },
   {
     "docId": "1QAbxdfNxPD",
-    "seq": 3,
+    "seq": 4,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -69,7 +91,7 @@
   },
   {
     "docId": "1QAbRjHVQyK",
-    "seq": 4,
+    "seq": 5,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -91,7 +113,7 @@
   },
   {
     "docId": "1QAbRjHVP2e",
-    "seq": 5,
+    "seq": 6,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -113,7 +135,7 @@
   },
   {
     "docId": "1QAbRjHVO26",
-    "seq": 6,
+    "seq": 7,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -135,7 +157,7 @@
   },
   {
     "docId": "1QAbRjHVMF_",
-    "seq": 7,
+    "seq": 8,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "대만",
@@ -157,7 +179,7 @@
   },
   {
     "docId": "1QAbRjHVKla",
-    "seq": 8,
+    "seq": 9,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -179,7 +201,7 @@
   },
   {
     "docId": "1QAbRjHVJCk",
-    "seq": 9,
+    "seq": 10,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "덴마크",
@@ -201,7 +223,7 @@
   },
   {
     "docId": "1QAXzca6_BU",
-    "seq": 10,
+    "seq": 11,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -223,7 +245,7 @@
   },
   {
     "docId": "1QAVyxNrk5_",
-    "seq": 11,
+    "seq": 12,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -245,7 +267,7 @@
   },
   {
     "docId": "1Q1X48wtmJ0",
-    "seq": 80,
+    "seq": 81,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",

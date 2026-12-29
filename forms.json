@@ -4066,5 +4066,13 @@
   "sterile": "",
   "cls": "",
   "clsCount": null
+ },
+ "1QA-Ce77jC-": {
+  "forms": [
+   "비무균-일반제제-내용고형제"
+  ],
+  "sterile": "비무균",
+  "cls": "",
+  "clsCount": null
  }
 }
