@@ -59,8 +59,13 @@
       "firstSeen": "2026-12-29T09:17:12.913Z",
       "site": "Shionogi Pharma. Co. Ltd. (Settsu Plant)",
       "regDate": "2026-12-29"
+    },
+    "1QB5EtLJapI": {
+      "firstSeen": "2026-12-30T05:41:09.230Z",
+      "site": "성이바이오제약주식회사",
+      "regDate": "2026-12-30"
     }
   },
   "lastWarnAt": "2026-12-29T17:48:40.808Z",
-  "lastFetchOkAt": "2026-12-29T23:17:24.625Z"
+  "lastFetchOkAt": "2026-12-30T05:41:09.230Z"
 }

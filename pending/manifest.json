@@ -1,7 +1,29 @@
 [
   {
-    "docId": "1QA-Ce77jC-",
+    "docId": "1QB5EtLJapI",
     "seq": 1,
+    "prePost": "사후",
+    "type": "완제(단일)",
+    "country": "대한민국",
+    "site": "성이바이오제약주식회사",
+    "address": "강원특별자치도 원주시 지정면 지래울로 1841층 일부, 3층",
+    "inspStart": "2026-07-22",
+    "inspEnd": "2026-07-24",
+    "regDate": "2026-12-30",
+    "file": null,
+    "downUrl": "https://nedrug.mfds.go.kr/cmn/edms/down/1QB5EtLJapI",
+    "ext": "pdf",
+    "hasText": true,
+    "forms": [
+      "비무균-일반제제-내용고형제(정제, 캡슐제)"
+    ],
+    "sterile": "비무균",
+    "cls": "",
+    "clsCount": null
+  },
+  {
+    "docId": "1QA-Ce77jC-",
+    "seq": 2,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "일본",
@@ -23,7 +45,7 @@
   },
   {
     "docId": "1QAzYo83-Cb",
-    "seq": 2,
+    "seq": 3,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -46,7 +68,7 @@
   },
   {
     "docId": "1QAzYo83-Bi",
-    "seq": 3,
+    "seq": 4,
     "prePost": "사후",
     "type": "완제+원료(겸업)",
     "country": "대한민국",
@@ -69,7 +91,7 @@
   },
   {
     "docId": "1QAbxdfNxPD",
-    "seq": 4,
+    "seq": 5,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -91,7 +113,7 @@
   },
   {
     "docId": "1QAbRjHVQyK",
-    "seq": 5,
+    "seq": 6,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "독일",
@@ -113,7 +135,7 @@
   },
   {
     "docId": "1QAbRjHVP2e",
-    "seq": 6,
+    "seq": 7,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -135,7 +157,7 @@
   },
   {
     "docId": "1QAbRjHVO26",
-    "seq": 7,
+    "seq": 8,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "프랑스",
@@ -157,7 +179,7 @@
   },
   {
     "docId": "1QAbRjHVMF_",
-    "seq": 8,
+    "seq": 9,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "대만",
@@ -179,7 +201,7 @@
   },
   {
     "docId": "1QAbRjHVKla",
-    "seq": 9,
+    "seq": 10,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "인도",
@@ -201,7 +223,7 @@
   },
   {
     "docId": "1QAbRjHVJCk",
-    "seq": 10,
+    "seq": 11,
     "prePost": "사후",
     "type": "원료(단일)",
     "country": "덴마크",
@@ -223,7 +245,7 @@
   },
   {
     "docId": "1QAXzca6_BU",
-    "seq": 11,
+    "seq": 12,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -245,7 +267,7 @@
   },
   {
     "docId": "1QAVyxNrk5_",
-    "seq": 12,
+    "seq": 13,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
@@ -267,7 +289,7 @@
   },
   {
     "docId": "1Q1X48wtmJ0",
-    "seq": 81,
+    "seq": 82,
     "prePost": "사후",
     "type": "완제(단일)",
     "country": "대한민국",
